@@ -641,6 +641,48 @@
             ]
         },
         {
+            "pakku_id": "LuO6lNkuepRd3Wqb",
+            "pakku_links": [
+                "wHmJOMyGTDLNaEB7"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "commandkeys"
+            },
+            "name": {
+                "modrinth": "Command Keys"
+            },
+            "id": {
+                "modrinth": "65UyswbY"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "commandkeys-fabric-3.103.2+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/65UyswbY/versions/X2VJ6to4/commandkeys-fabric-3.103.2+26.2.jar",
+                    "id": "X2VJ6to4",
+                    "parent_id": "65UyswbY",
+                    "hashes": {
+                        "sha512": "f439f890fea16fadaddcf84f7da006d6dd20a7e19117f1b6f9b047f35a2b9814ff930fcff1759b3be7b915784fbb43a053b9cd331f141c179643d94216deabbd",
+                        "sha1": "14b906a03df2d3add41859c7d3a7118b7c1a711e"
+                    },
+                    "required_dependencies": [
+                        "mOgUt4GM"
+                    ],
+                    "size": 269828,
+                    "date_published": "2026-10-09T10:41:26.932667Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "mbz8Os3Bu32l0V11",
             "type": "MOD",
             "side": "SERVER",
