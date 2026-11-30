@@ -2679,7 +2679,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modmenu-20.0.3.jar",
+                    "file_name": "modmenu-20.0.4.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2688,19 +2688,19 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/iRo7AZXf/modmenu-20.0.3.jar",
-                    "id": "iRo7AZXf",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
+                    "id": "6Y7arWuG",
                     "parent_id": "mOgUt4GM",
                     "hashes": {
-                        "sha512": "c8224aa7a460d0c56ccb9978a112e4ad0d3eb17e2796e0c468a2392d220749f4f602838a11b3666145462c26078a879ab8a2fc177aa440f58e189c92a0088d6e",
-                        "sha1": "9fc381627b471c18d67156e846228f51ff2ea5b4"
+                        "sha512": "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0",
+                        "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "eXts2L7r"
                     ],
-                    "size": 616919,
-                    "date_published": "2026-09-24T19:34:19.274511Z"
+                    "size": 858881,
+                    "date_published": "2026-11-30T07:59:57.753788Z"
                 }
             ]
         },
