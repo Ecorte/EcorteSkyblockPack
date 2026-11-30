@@ -641,64 +641,6 @@
             ]
         },
         {
-            "pakku_id": "Cm104boFgP5A7IhL",
-            "pakku_links": [
-                "SD1UEyaVaN4LoByC"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "compose-multiplatform"
-            },
-            "name": {
-                "modrinth": "Compose Multiplatform"
-            },
-            "id": {
-                "modrinth": "eHe8QhtD"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
-                        "1.21.2",
-                        "1.21.3",
-                        "1.21.4",
-                        "1.21.5",
-                        "1.21.6",
-                        "1.21.7",
-                        "1.21.8",
-                        "1.21.9",
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/bMhjbdhu/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
-                    "id": "bMhjbdhu",
-                    "parent_id": "eHe8QhtD",
-                    "hashes": {
-                        "sha512": "6367dcf17f93cd664c95a7d1e9b16e4461726e342a6af8be207aa82ecbacfb213738efb856668d26f8332bcca0367fe08e57a575fc237340469ead9e9d4fc9dd",
-                        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01"
-                    },
-                    "required_dependencies": [
-                        "Ha28R6CL"
-                    ],
-                    "size": 12066946,
-                    "date_published": "2026-10-30T23:06:55.702913Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "mbz8Os3Bu32l0V11",
             "type": "MOD",
             "side": "SERVER",
@@ -3092,7 +3034,8 @@
             "pakku_id": "rsoqCf5uPryMfw02",
             "pakku_links": [
                 "SD1UEyaVaN4LoByC",
-                "Cm104boFgP5A7IhL"
+                "Cm104boFgP5A7IhL",
+                "hzsf9weM9VQk2gKM"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -3355,6 +3298,50 @@
                     ],
                     "size": 141191,
                     "date_published": "2026-10-10T14:39:38.082322Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "hzsf9weM9VQk2gKM",
+            "pakku_links": [
+                "UlQ07pl4JvLNpZoQ",
+                "SD1UEyaVaN4LoByC"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "polycompose"
+            },
+            "name": {
+                "modrinth": "PolyCompose"
+            },
+            "id": {
+                "modrinth": "eHe8QhtD"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "polycompose-26.2-fabric-3.0.10.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/OtcKE6Xa/polycompose-26.2-fabric-3.0.10.jar",
+                    "id": "OtcKE6Xa",
+                    "parent_id": "eHe8QhtD",
+                    "hashes": {
+                        "sha512": "f1b5ff11e01eac64b1775c3174b66e5df07922591f70e18890bdb6735d8ae75319e102af1b2a4298195fd57fb5f8a4928af1bbb8776350d054bf26f8182f5f45",
+                        "sha1": "8884e20fc1cc2d8d4f31239c0d1c7cfcfd6774d4"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "Ha28R6CL"
+                    ],
+                    "size": 15796059,
+                    "date_published": "2026-11-28T14:20:03.892217Z"
                 }
             ]
         },
