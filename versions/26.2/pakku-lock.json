@@ -4,7 +4,7 @@
         "26.2"
     ],
     "loaders": {
-        "fabric": "0.19.3"
+        "fabric": ""
     },
     "projects": [
         {
@@ -1447,25 +1447,6 @@
             ]
         },
         {
-            "pakku_id": "OdvVGtwBcbplhbpD",
-            "pakku_links": [
-                "UlQ07pl4JvLNpZoQ",
-                "SD1UEyaVaN4LoByC"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "firmament"
-            },
-            "name": {
-                "modrinth": "Firmament for Hypixel SkyBlock"
-            },
-            "id": {
-                "modrinth": "IJNUBZ2a"
-            },
-            "files": []
-        },
-        {
             "pakku_id": "DnH4CddKM23QIBuH",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",
@@ -2559,21 +2540,6 @@
             ]
         },
         {
-            "pakku_id": "JVkFYXjOm44WRofA",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "longview"
-            },
-            "name": {
-                "modrinth": "Longview"
-            },
-            "id": {
-                "modrinth": "4lDrPSXX"
-            },
-            "files": []
-        },
-        {
             "pakku_id": "l5TumoC2aAqhgmbE",
             "type": "MOD",
             "side": "CLIENT",
@@ -3559,6 +3525,52 @@
                     ],
                     "size": 84759,
                     "date_published": "2026-11-17T19:56:08.255860Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "etrPZwCfAKjD0gFE",
+            "pakku_links": [
+                "rsoqCf5uPryMfw02",
+                "SD1UEyaVaN4LoByC",
+                "UlQ07pl4JvLNpZoQ"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "polydium"
+            },
+            "name": {
+                "modrinth": "Polydium (Vulkan 1.21.11 - 26.1.2 / VulkanMod+)"
+            },
+            "id": {
+                "modrinth": "hbSfT032"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "polydium-1.4.15+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/jxcirP4w/polydium-1.4.15+26.2.jar",
+                    "id": "jxcirP4w",
+                    "parent_id": "hbSfT032",
+                    "hashes": {
+                        "sha512": "9ff86799f578599467c89fe62c0673b6eff08470f3068fb22e4a53c945f1adecf23ba653ac4dff37422b01aceac12317edd4f9dabda05132668b117e933eca9d",
+                        "sha1": "810d21f7dde0f618c27609cb4eec8a02748b6a51"
+                    },
+                    "required_dependencies": [
+                        "AibBIVmj",
+                        "Ha28R6CL",
+                        "P7dR8mSH"
+                    ],
+                    "size": 1271326,
+                    "date_published": "2026-11-16T22:53:17.873161Z"
                 }
             ]
         },
