@@ -156,7 +156,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "behindyouv3-3.5.2+26.2.jar",
+                    "file_name": "behindyouv3-3.5.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -164,19 +164,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/VupzwUF6/behindyouv3-3.5.2+26.2.jar",
-                    "id": "VupzwUF6",
+                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/LTKZ8ZUG/behindyouv3-3.5.3+26.2.jar",
+                    "id": "LTKZ8ZUG",
                     "parent_id": "sAFPANmp",
                     "hashes": {
-                        "sha512": "5d5e9f56be7ee1c137cde4525fb6a8a7a033773bcbdfe85316aadfcf07503091e7b23d5ab6ceb7e7c352f805e686404e6f38d00d6328b99f4b4733ddc5b27a7e",
-                        "sha1": "7f46ca23316e86c95c939e69fd57008e004d69a1"
+                        "sha512": "1257d90a92b29e770889621c041fd030dde1e07b4d9093628f40f554d67f9026ce98f8ee74e866aae542377a06d0093a3094b53a621148a93764430babb05820",
+                        "sha1": "c37238790790b69b34af526d0b79e450e560aefa"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 95698,
-                    "date_published": "2026-11-17T18:36:25.625567Z"
+                    "size": 97965,
+                    "date_published": "2026-12-03T11:28:50.379543Z"
                 }
             ]
         },
@@ -495,7 +495,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chatting-3.2.7+26.2.jar",
+                    "file_name": "chatting-3.2.8+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -503,19 +503,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/HpqE427y/chatting-3.2.7+26.2.jar",
-                    "id": "HpqE427y",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/YrXvzlI2/chatting-3.2.8+26.2.jar",
+                    "id": "YrXvzlI2",
                     "parent_id": "8pJYUDNi",
                     "hashes": {
-                        "sha512": "3f59f1ecc73d0bfcc1e6abf3aa69e9fcdbe619c2476c7185175a842f19b0e8526adf610df1a98d0fe8a6e4ef0aebfa76dbaaf49515ee5056a58e08a95359d07b",
-                        "sha1": "7072e32fdff1233fcc2ad5a844d141cdab7592e2"
+                        "sha512": "a5dc0db14719558f0cb72adea3dacb42dd5211bdad1a60a3fccc5f4526d11001e0b0cb253030b5351e39bcc2c1eddd24ffedaef6d52da8db3d0f9a2fb8b9df13",
+                        "sha1": "0c7bf4d9290a2943502e98bf9edad2348384dfe7"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 230936,
-                    "date_published": "2026-11-17T21:04:09.708965Z"
+                    "size": 231097,
+                    "date_published": "2026-12-02T11:31:51.700154Z"
                 }
             ]
         },
@@ -789,7 +789,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "CrashPatch-2.3.0+26.2.jar",
+                    "file_name": "CrashPatch-2.3.1+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -797,20 +797,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/SqKB1RLq/CrashPatch-2.3.0+26.2.jar",
-                    "id": "SqKB1RLq",
+                    "url": "https://cdn.modrinth.com/data/nZ3E8WQz/versions/scKsAmad/CrashPatch-2.3.1+26.2.jar",
+                    "id": "scKsAmad",
                     "parent_id": "nZ3E8WQz",
                     "hashes": {
-                        "sha512": "588856b2d1d990a6af9ca918ffca6e9b4cd1d176169e6d0043c0e0896cbca893635df7aff83f118ca5ea219c5f2743733ee50d236e72bed6544dfaef4b2bd13e",
-                        "sha1": "c36e4fff71d3c397e02d90ffc76cfb05bb8fec94"
+                        "sha512": "1ffa64270c84c351f8be26e1a4d43e4d8350cdaea0e533b160d543541a8158e4f355cb1e3aba2c90ead0b50f93127624b1b2396f3415e20af5ae4d83a413b4e0",
+                        "sha1": "c34379dc818d7ef56d9ebc0db3f5ad8cf931e727"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
-                        "Ha28R6CL",
-                        "yM94ont6"
+                        "yM94ont6",
+                        "Ha28R6CL"
                     ],
-                    "size": 255370,
-                    "date_published": "2026-11-21T13:45:30.453618Z"
+                    "size": 268272,
+                    "date_published": "2026-12-01T05:12:30.065196Z"
                 }
             ]
         },
@@ -1204,7 +1204,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+                    "file_name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
                     "mc_versions": [
                         "1.14",
                         "1.14.1",
@@ -1239,8 +1239,6 @@
                         "1.20.6",
                         "1.21",
                         "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
                         "1.21.2",
                         "1.21.3",
                         "1.21.4",
@@ -1249,6 +1247,8 @@
                         "1.21.7",
                         "1.21.8",
                         "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
                         "26.1",
                         "26.1.1",
                         "26.1.2",
@@ -1259,16 +1259,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
-                    "id": "SKW1BTL3",
+                    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+                    "id": "5gm6MHc3",
                     "parent_id": "Ha28R6CL",
                     "hashes": {
-                        "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d",
-                        "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"
+                        "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+                        "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
                     },
                     "required_dependencies": [],
-                    "size": 8142878,
-                    "date_published": "2026-10-09T08:17:15.786208Z"
+                    "size": 8344584,
+                    "date_published": "2026-12-02T13:36:17.580590Z"
                 }
             ]
         },
@@ -2506,7 +2506,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "malilib-fabric-26.2-0.29.6.jar",
+                    "file_name": "malilib-fabric-26.2-0.29.7.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2514,16 +2514,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/KvjmGjAV/malilib-fabric-26.2-0.29.6.jar",
-                    "id": "KvjmGjAV",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/BnTeF91q/malilib-fabric-26.2-0.29.7.jar",
+                    "id": "BnTeF91q",
                     "parent_id": "GcWjdA9I",
                     "hashes": {
-                        "sha512": "0fab398f835d9c4736dac65510f707c77a60be6e6051bfd008225c20a5ff13e146296da258bee551d39fa28102b8854d77fa25b2ecb6b0f89fb3c874bac563db",
-                        "sha1": "8e4959313bec2d413ac898d1a030f1d73d419d5a"
+                        "sha512": "9af615d3ded3e5536e91de5b8d67610542159fc0f4981be24d06f687cbfc4f9afeb4f5ba562bf7c3521573f41c179cb1d452fa08086f3ccd61127dde8bff6fed",
+                        "sha1": "d4c1cdc1b85d4f601a3d39c93b832dcf48e640df"
                     },
                     "required_dependencies": [],
-                    "size": 2037195,
-                    "date_published": "2026-09-04T18:29:23.813423Z"
+                    "size": 2091776,
+                    "date_published": "2026-11-30T23:29:29.192337Z"
                 }
             ]
         },
@@ -2546,7 +2546,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "minihud-fabric-26.2-0.40.7.jar",
+                    "file_name": "minihud-fabric-26.2-0.40.8.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2554,18 +2554,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/K5zZmb6o/minihud-fabric-26.2-0.40.7.jar",
-                    "id": "K5zZmb6o",
+                    "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/jL8mfKwK/minihud-fabric-26.2-0.40.8.jar",
+                    "id": "jL8mfKwK",
                     "parent_id": "UMxybHE8",
                     "hashes": {
-                        "sha512": "270ee1832bffb010c69f5ca2f0af6bccfd23006926e346d8cd66f46e22d0bcebc90e0775ea9d004ed2787fae290b12c114c3ef0af1c18a947856b5c561b908f3",
-                        "sha1": "01054e0c8b2cefb368a0ba435aae311c065f67cc"
+                        "sha512": "8d5841d0ba11b2934d72e8c2140fec482a8485bcbcb0fd0f29bda2db7aca3eb8a375e72914ad39787081f3f066e700333d8af61988ca5f7e2e15755e4264ab79",
+                        "sha1": "2297ac98c437dddd74aaa12c970712e9780f9d0a"
                     },
                     "required_dependencies": [
                         "GcWjdA9I"
                     ],
-                    "size": 932987,
-                    "date_published": "2026-09-04T18:37:12.020296Z"
+                    "size": 939377,
+                    "date_published": "2026-11-30T23:41:45.385873Z"
                 }
             ]
         },
@@ -3053,7 +3053,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "OneConfig-26.2-fabric-1.9.5.jar",
+                    "file_name": "OneConfig-26.2-fabric-1.10.4.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3061,20 +3061,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/cxUgcrpK/OneConfig-26.2-fabric-1.9.5.jar",
-                    "id": "cxUgcrpK",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/95sW4TeX/OneConfig-26.2-fabric-1.10.4.jar",
+                    "id": "95sW4TeX",
                     "parent_id": "AibBIVmj",
                     "hashes": {
-                        "sha512": "e8acca808494752ea29979f24410554bc866586945be6faed2c2bdd96b871c9497991c6418ecb1e9d8a00168c891564e43fc493769956caa1c7020cdaea5893a",
-                        "sha1": "415accd722dd4697964d0e8975c1ffb74e7eb8f3"
+                        "sha512": "004382fd10d28466c72d4b1c870f33987ba63f021059e3d7fc4c73aaeb83c0e602756e1db62c6dc8472c38804202099e79a02c0f1dd73f2a459b27daccddd52a",
+                        "sha1": "f51ac7d15f8a9528ad14bff9a658c277431cac51"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
+                        "P7dR8mSH",
                         "eHe8QhtD",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
-                    "size": 13731095,
-                    "date_published": "2026-11-25T06:31:19.236211Z"
+                    "size": 14447773,
+                    "date_published": "2026-12-02T12:30:41.514375Z"
                 }
             ]
         },
@@ -3323,7 +3323,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polycompose-26.2-fabric-3.0.10.jar",
+                    "file_name": "polycompose-26.2-fabric-3.1.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3331,19 +3331,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/OtcKE6Xa/polycompose-26.2-fabric-3.0.10.jar",
-                    "id": "OtcKE6Xa",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/X26Eflix/polycompose-26.2-fabric-3.1.2.jar",
+                    "id": "X26Eflix",
                     "parent_id": "eHe8QhtD",
                     "hashes": {
-                        "sha512": "f1b5ff11e01eac64b1775c3174b66e5df07922591f70e18890bdb6735d8ae75319e102af1b2a4298195fd57fb5f8a4928af1bbb8776350d054bf26f8182f5f45",
-                        "sha1": "8884e20fc1cc2d8d4f31239c0d1c7cfcfd6774d4"
+                        "sha512": "82e3fe0d6741700b2436e8dc188f2cbeb7e4858f31df840312718ef3d1b8a6530aef79d3ecfba21373c19f5ff70e69e865d3555ba6893ba32b46c840cda1a61f",
+                        "sha1": "309f2753187d5417151a30c9df606e20b7af2538"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 15796059,
-                    "date_published": "2026-11-28T14:20:03.892217Z"
+                    "size": 15869309,
+                    "date_published": "2026-12-02T10:25:29.509503Z"
                 }
             ]
         },
@@ -3411,7 +3411,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polysprint-1.3.5+26.2.jar",
+                    "file_name": "polysprint-1.3.6+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3419,20 +3419,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/kjZO8FWA/polysprint-1.3.5+26.2.jar",
-                    "id": "kjZO8FWA",
+                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/BM6KfDgE/polysprint-1.3.6+26.2.jar",
+                    "id": "BM6KfDgE",
                     "parent_id": "i9xRThb3",
                     "hashes": {
-                        "sha512": "e4a8e5bc17c592416beee84ad6901bd4c48f84bdafaea85e6e2be7fa7e2325aec7fcf2b1c5d3963f16870912c344e8422a219e1a4b816b480df17320a284fdd5",
-                        "sha1": "98223bf8e0e7806baf7fd2b59eb6a4d75b727fcf"
+                        "sha512": "2052f05e37dc7e60c2dd3787db409c5e3c1928a7a45f5b6addbd52b2b6e54bd35fdaed96c84b6331a5257c7c1a8a2d3acebde9139668acaed26c365b24704069",
+                        "sha1": "a04cbcdf5942f719c701741797d272f24e022cb6"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
                         "Ha28R6CL",
-                        "AibBIVmj"
+                        "AibBIVmj",
+                        "P7dR8mSH"
                     ],
-                    "size": 101172,
-                    "date_published": "2026-11-17T20:59:01.882389Z"
+                    "size": 101615,
+                    "date_published": "2026-12-01T04:51:00.345228Z"
                 }
             ]
         },
@@ -3456,7 +3456,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polytime-1.3.4+26.2.jar",
+                    "file_name": "polytime-1.3.5+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3464,19 +3464,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/HsXPQ3EF/polytime-1.3.4+26.2.jar",
-                    "id": "HsXPQ3EF",
+                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/RQ2Mr9WI/polytime-1.3.5+26.2.jar",
+                    "id": "RQ2Mr9WI",
                     "parent_id": "m3kNp1iP",
                     "hashes": {
-                        "sha512": "9993fb33302efaa5a0ae86473ddfbf225bf850bf29d5edb54808ac6bc78b17ffea5a6355b8d444921c545479f5c70d527e887b9aed5faff320a1f1716c0b2d95",
-                        "sha1": "d3f513fb46e56cdc89055df0df1039fd46c3e200"
+                        "sha512": "d55302a4355e29041d4c84d81519ee2df385d077218b1f33702b17ed88ca06155c1e377b3fc3866fea78d8731d8b6baaf9664fa9670516a94f60506b924f3972",
+                        "sha1": "91cf0585e2f92f898020f7d5e5f1702d572f8a61"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "Ha28R6CL"
                     ],
-                    "size": 141049,
-                    "date_published": "2026-11-17T21:44:55.283442Z"
+                    "size": 141591,
+                    "date_published": "2026-12-01T04:46:42.871273Z"
                 }
             ]
         },
@@ -3545,7 +3545,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.25+26.2.jar",
+                    "file_name": "polydium-1.4.30+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3553,20 +3553,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/31wsO4GF/polydium-1.4.25+26.2.jar",
-                    "id": "31wsO4GF",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/CorLcIpS/polydium-1.4.30+26.2.jar",
+                    "id": "CorLcIpS",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "5a57255abb7e0313442ed6a74a3562dc3de9a955ad9b3d5fdb3fd01d22ed78f49335922477ea6709561de4e6b4ed74fa094da0402dbde4b2914ac21b7380e20f",
-                        "sha1": "a498ab6c05805f4d5b72e4665250f31d2fc4dd5e"
+                        "sha512": "438efc238d8008fbcee0cbda03000e4d2e3ce9d6df06a51c591c04143ec667b345aac41c3b07e6085bf5610f392b92a5049fe7cbe446da240aa6a87819bd5cf4",
+                        "sha1": "383f2eaae7d2f1df8b9476c874264692268ba84c"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
-                        "Ha28R6CL",
-                        "AibBIVmj"
+                        "AibBIVmj",
+                        "Ha28R6CL"
                     ],
-                    "size": 1330401,
-                    "date_published": "2026-11-29T01:23:11.063979Z"
+                    "size": 1378660,
+                    "date_published": "2026-12-03T00:06:08.350684Z"
                 }
             ]
         },
@@ -4057,7 +4057,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.5.0-mc26.2.jar",
+                    "file_name": "SkyHanni-9.6.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4065,20 +4065,20 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/N4SneavR/SkyHanni-9.5.0-mc26.2.jar",
-                    "id": "N4SneavR",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/fqIugDS5/SkyHanni-9.6.0-mc26.2.jar",
+                    "id": "fqIugDS5",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "1a4a87adcc0050b992b74f0218681040f9771b243daf517871b72f6259e239007b000b8d86bf473217be1864653b9adf0168c04861443d621b01db78e5f1214d",
-                        "sha1": "dea773c7631e70ccb8fbb3ce61efc43f4257439f"
+                        "sha512": "29f53c0166a9b51913d298959c6b7d672edaf6c40dc6f778f86969ad09078fe411a0ab0ae2bc00390bbeb5d20c428036631d5c5c3948b1ad47f82127a921a0e8",
+                        "sha1": "2f85054f7be02bf88caeab3fb8126b398f999d19"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
+                        "P7dR8mSH",
                         "1A2mKfBx",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
-                    "size": 29469891,
-                    "date_published": "2026-11-19T14:23:23.582839Z"
+                    "size": 29548504,
+                    "date_published": "2026-12-02T10:58:48.228703Z"
                 }
             ]
         },
@@ -4185,7 +4185,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1-beta.2+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1-beta.3+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4193,19 +4193,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/pklWjNrW/SBO-0.8.1-beta.2+26.2-fabric.jar",
-                    "id": "pklWjNrW",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/5OUiq2m4/SBO-0.8.1-beta.3+26.2-fabric.jar",
+                    "id": "5OUiq2m4",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "d30b59a84a00f89eb64f5d8ae049ff1d6689bfe31592c4dadf4436a85e9db6498c559b48c0492fe4d8569b8e06ec0165803d984c048e9417bec71b1b02121c14",
-                        "sha1": "67773a792ceaf3a82b0b619fa070a9a9070f85d3"
+                        "sha512": "8ffdddb2567e20256f687a8768daca37b12009d45875a1541cd8633bfada0e9ddb05252742b234af3f82b592f44e16a86597bc1c76a34d73abffc45a0bf58828",
+                        "sha1": "a0793da448dd2eb0fe86fc35b09067d59fd7710c"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 8199560,
-                    "date_published": "2026-11-30T18:43:09.025776Z"
+                    "size": 8335617,
+                    "date_published": "2026-12-02T01:31:31.689957Z"
                 }
             ]
         },
@@ -4274,7 +4274,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Skysoft-0.1.32-mc26.2.jar",
+                    "file_name": "Skysoft-0.1.33-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4282,20 +4282,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TTWihmjT/versions/myfVDhgY/Skysoft-0.1.32-mc26.2.jar",
-                    "id": "myfVDhgY",
+                    "url": "https://cdn.modrinth.com/data/TTWihmjT/versions/KximIepD/Skysoft-0.1.33-mc26.2.jar",
+                    "id": "KximIepD",
                     "parent_id": "TTWihmjT",
                     "hashes": {
-                        "sha512": "27ce06367033f2c10b0d0eff1f25ffbf25aea821786b90f146936998282df50140e7fc401178924c29c12dc4d84804eeec63f3982f4e16b335f88612420dd9a0",
-                        "sha1": "07a4daf66439655768034f2361be091706cac225"
+                        "sha512": "ce6cec8abdef3e35ef4ad7eae22fc1bd05113c486e445633c7f7d1a8f1d6eb75fed2886e4b38da34d8240ad80bbe4f19e992b8e7e73d0d5661cb2b1fbcf479b3",
+                        "sha1": "e09bd2a9f700208d0287a4f8e5f8689ccb307658"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
+                        "P7dR8mSH",
                         "1A2mKfBx",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
-                    "size": 11009184,
-                    "date_published": "2026-11-10T16:23:05.928193Z"
+                    "size": 11014210,
+                    "date_published": "2026-12-01T05:43:22.857204Z"
                 }
             ]
         },
@@ -4566,7 +4566,7 @@
                 "modrinth": "stella"
             },
             "name": {
-                "modrinth": "Stella"
+                "modrinth": "Stella | Hypixel Skyblock"
             },
             "id": {
                 "modrinth": "ZSWJelST"
@@ -4695,7 +4695,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "vanillahud-3.5.21+26.2.jar",
+                    "file_name": "vanillahud-3.5.22+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4703,20 +4703,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/ky5Cx6UH/vanillahud-3.5.21+26.2.jar",
-                    "id": "ky5Cx6UH",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/G69iS188/vanillahud-3.5.22+26.2.jar",
+                    "id": "G69iS188",
                     "parent_id": "pWXJaKrX",
                     "hashes": {
-                        "sha512": "d8bcb9757222104aeffb9c190ebb35b126c94addcf70e9b735cf16e9065881646fb6a4878e5687912a0fd8c7ab69b0987fea869db091a67e3e390a7dda9ad3c0",
-                        "sha1": "049f29d54593a22f9596328fc613ada708bccb1c"
+                        "sha512": "10578d1ac1b003ddc985330e58adb577fe24f48f7f0e156f7904441d149823ccec154b1161e9f400b035b4bbc353220156bd745d7c0d884fae532fddbe78f703",
+                        "sha1": "d2e39520113ccf8fcd8c334be32a4568bf29facf"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH",
                         "AibBIVmj"
                     ],
-                    "size": 485090,
-                    "date_published": "2026-11-29T13:43:22.349674Z"
+                    "size": 491792,
+                    "date_published": "2026-12-02T11:03:55.457901Z"
                 }
             ]
         },
