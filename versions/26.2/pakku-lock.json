@@ -1126,7 +1126,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "evergreenhud-3.10.2+26.2.jar",
+                    "file_name": "evergreenhud-3.10.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1134,20 +1134,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/vQfeZgfI/evergreenhud-3.10.2+26.2.jar",
-                    "id": "vQfeZgfI",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/DqUTWVLl/evergreenhud-3.10.3+26.2.jar",
+                    "id": "DqUTWVLl",
                     "parent_id": "1yIQcc2b",
                     "hashes": {
-                        "sha512": "c4250550ab15ee9c6a1e87d0460a9e2dd5cc9f3a921d4833b3400c6a6721b7d53cdff5c95f3762bc02c2cd9a3d0d7bf74c126bb2eeb1b4c81375c88f120742a9",
-                        "sha1": "a913667f3fd533c2a1676debb042f6916732ab43"
+                        "sha512": "2f74dd0be3148849ebd3119adf97580b83e86806197897ec19d235a696a38745bf38de33221c3361a676cf141cf1e0e0b38553ac27568dea4823c3fb628a14b6",
+                        "sha1": "6766e89dfe16530931a14050046676635b0fa938"
                     },
                     "required_dependencies": [
-                        "AibBIVmj",
                         "P7dR8mSH",
+                        "AibBIVmj",
                         "Ha28R6CL"
                     ],
-                    "size": 1129852,
-                    "date_published": "2026-11-29T13:44:12.152631Z"
+                    "size": 1139877,
+                    "date_published": "2026-12-06T17:32:34.696234Z"
                 }
             ]
         },
@@ -1372,7 +1372,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Feesh-1.18.3+26.2-fabric.jar",
+                    "file_name": "Feesh-1.19.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1380,19 +1380,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/16KD1TLC/Feesh-1.18.3+26.2-fabric.jar",
-                    "id": "16KD1TLC",
+                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/r9HYCnYa/Feesh-1.19.0+26.2-fabric.jar",
+                    "id": "r9HYCnYa",
                     "parent_id": "QCpogurE",
                     "hashes": {
-                        "sha512": "5b97e14148dba9ab0f6a871c07385dbff79292c278f2d76dda2dd07d0e26e20a2e3341dc02b1669292cb853027d1c756213f9a785e31c1727ba94fc86ddc2561",
-                        "sha1": "93b5c60e65e4e3aae71d93a3e26e277390bd444f"
+                        "sha512": "47cc976d582b44c8d4f8318f45d2c246ab6ec60d4823a387fdc39251d1545a8bc067e2905832319c1908ed71be88abbce7dfd5a1ab1ccc144124cbbe44532402",
+                        "sha1": "6d5e1cb51f40f0b62784deb6b76ddb667e5114f3"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 2972467,
-                    "date_published": "2026-11-24T20:19:29.271264Z"
+                    "size": 3083617,
+                    "date_published": "2026-12-06T15:41:34.147624Z"
                 }
             ]
         },
@@ -3142,7 +3142,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-1.2.16.jar",
+                    "file_name": "obe+26.2-1.2.17.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3151,18 +3151,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/dNFMaXTO/obe+26.2-1.2.16.jar",
-                    "id": "dNFMaXTO",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/UoRE9e4a/obe+26.2-1.2.17.jar",
+                    "id": "UoRE9e4a",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "935c2c4879e3ac73db9a185e8fdabdc231fe33c5ad74808d65788684c8556e8f7144800114f5ff55acee27cace8e108d518e9b725aa68d782b32ad5c10b97def",
-                        "sha1": "008df063c6d9e5d99dfb9a107375981fa5aff4bc"
+                        "sha512": "7b2347d9c2c115730afaa4c7b997889afe55f60fefb70259696c297e69331e15b66dbb8bf27197417f9d05f8d66e17f47463bf916c187c86d1b2e7b821cc6f6f",
+                        "sha1": "2a49d537493b28e6195bc8f59e8cc540a47777a1"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 255317,
-                    "date_published": "2026-11-26T21:56:46.356583Z"
+                    "size": 260481,
+                    "date_published": "2026-12-06T10:33:18.676723Z"
                 }
             ]
         },
