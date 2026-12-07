@@ -2925,7 +2925,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "NopoMod-2.7.0-26.2.jar",
+                    "file_name": "NopoMod-2.8.0-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2933,20 +2933,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/jygLhCKB/versions/oWzzGVNn/NopoMod-2.7.0-26.2.jar",
-                    "id": "oWzzGVNn",
+                    "url": "https://cdn.modrinth.com/data/jygLhCKB/versions/JPChr8pl/NopoMod-2.8.0-26.2.jar",
+                    "id": "JPChr8pl",
                     "parent_id": "jygLhCKB",
                     "hashes": {
-                        "sha512": "72c5b201fda00ef39df356dd2fba45854e856f381a2333e9d2e20e30bc69b80db35ae28b1163de5e127bfca2d497d90f2dd6920c6472e7fa903f3d602b12f8df",
-                        "sha1": "c1c0493f1f3c80a613fed3465df392ed8d8fc9c4"
+                        "sha512": "e53a0b3e55e11297ee0ac70e5124ce349922d9e4dc816319fc43bb75e1b14cd41b8b316bf5b818b61425fd74bd5f278a0e899506141ae950444620f8c8780d9f",
+                        "sha1": "1d7233d2519defec085dfb932ef044d838057100"
                     },
                     "required_dependencies": [
-                        "1A2mKfBx",
                         "P7dR8mSH",
+                        "1A2mKfBx",
                         "Ha28R6CL"
                     ],
-                    "size": 10444663,
-                    "date_published": "2026-11-15T10:44:26.209199Z"
+                    "size": 10444384,
+                    "date_published": "2026-12-06T23:20:08.420456Z"
                 }
             ]
         },
@@ -3323,7 +3323,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polycompose-26.2-fabric-3.1.3.jar",
+                    "file_name": "polycompose-26.2-fabric-3.1.4.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3331,19 +3331,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/jTGlaTk6/polycompose-26.2-fabric-3.1.3.jar",
-                    "id": "jTGlaTk6",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/2RWQ8M24/polycompose-26.2-fabric-3.1.4.jar",
+                    "id": "2RWQ8M24",
                     "parent_id": "eHe8QhtD",
                     "hashes": {
-                        "sha512": "a4f723ddb962fd0a98794e0df73572389a93df1f997e778d6828ca8beb91dc8eb908befed3d58c853fe95e924c853cae24421cef005566262c06a7281e74b028",
-                        "sha1": "05493e18c0d96a70be9ab211dccb43a472bb4cd4"
+                        "sha512": "663607dc9008579c922b858873c577b4adf013497be6537ef109be36c6c14919f63e840ffa22092817fadf233f92205884f5000af41fc45d4d5bb04e6055859b",
+                        "sha1": "3e23f2ef9c39f4cf1d1d46772259aa71a66cde04"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 15869179,
-                    "date_published": "2026-12-04T20:38:53.159082Z"
+                    "size": 15869455,
+                    "date_published": "2026-12-06T20:54:35.170207Z"
                 }
             ]
         },
@@ -4057,7 +4057,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.7.0-mc26.2.jar",
+                    "file_name": "SkyHanni-9.8.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4065,20 +4065,20 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/INaAZOMt/SkyHanni-9.7.0-mc26.2.jar",
-                    "id": "INaAZOMt",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/iZCjBtg3/SkyHanni-9.8.0-mc26.2.jar",
+                    "id": "iZCjBtg3",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "62a54b2c38e70412578913662fde30cc032b697e2e91b7bedcf83c210faa1ff31e8262dc55864812d6718ee37bd103b8b5aa9d96054bfc5af1f3ef600edcbd4c",
-                        "sha1": "0327a909ce0ebf1c45a6d4a387d0f3686c6ff340"
+                        "sha512": "d19b307ab307fe6361b642a58c6253a9023f13027798a4748c8f521d498af1e6955cefa1d97970a883902bf6f2a42dcb00d4f1a99cfd6693fdb372b4b237da51",
+                        "sha1": "18a72a75f79f597c1d63d9dbbf398ffe48cf5089"
                     },
                     "required_dependencies": [
+                        "1A2mKfBx",
                         "Ha28R6CL",
-                        "P7dR8mSH",
-                        "1A2mKfBx"
+                        "P7dR8mSH"
                     ],
-                    "size": 29675097,
-                    "date_published": "2026-12-05T15:19:51.555756Z"
+                    "size": 29569600,
+                    "date_published": "2026-12-06T22:25:36.782988Z"
                 }
             ]
         },
@@ -5073,7 +5073,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "devonian-1.37.9.jar",
+                    "file_name": "devonian-1.38.9.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -5081,20 +5081,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/j4Tr5Ve2/versions/tp2oNs1U/devonian-1.37.9.jar",
-                    "id": "tp2oNs1U",
+                    "url": "https://cdn.modrinth.com/data/j4Tr5Ve2/versions/vS7MGrfj/devonian-1.38.9.jar",
+                    "id": "vS7MGrfj",
                     "parent_id": "j4Tr5Ve2",
                     "hashes": {
-                        "sha512": "7e7991646f82678ab6a1df85d1d5da27a07518fa637bec27ad85d471331e160da5256b776b2fcaf7d9f382d6e5c6129ba082946f9142abec95e61876e9070dfc",
-                        "sha1": "280017db7dd4449cb2cd1f5b53a85fc24e6fff2f"
+                        "sha512": "0c61699a67f55385f45420ea15d53eb3282c75fcdd9174bb089dcf94eaa60e18d9304c534fc6ace5944f72c7baaa19050e37123b4333401f29682786d23f91f1",
+                        "sha1": "735c27b522877afed8f9bc41924f2d1792b5738d"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "1A2mKfBx",
                         "P7dR8mSH"
                     ],
-                    "size": 4141443,
-                    "date_published": "2026-11-16T20:48:47.538187Z"
+                    "size": 4151574,
+                    "date_published": "2026-12-06T21:16:28.071769Z"
                 }
             ]
         },
