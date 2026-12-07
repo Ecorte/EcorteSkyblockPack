@@ -1883,7 +1883,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "lambdynamiclights-4.12.4+26.2.jar",
+                    "file_name": "lambdynamiclights-4.12.5+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1893,18 +1893,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/XVsaQXSm/lambdynamiclights-4.12.4+26.2.jar",
-                    "id": "XVsaQXSm",
+                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/mE0BPty8/lambdynamiclights-4.12.5+26.2.jar",
+                    "id": "mE0BPty8",
                     "parent_id": "yBW8D80W",
                     "hashes": {
-                        "sha512": "1e7c2abf18f4364cc8802c3ce21f9cbadd62074c1cf9829c025fe0d8dd04b6c7b47ca8fe6783b2399939fda0e40001d43dd82b6bced43546e9c26622ef3708c2",
-                        "sha1": "c842011792dbaf95bb6243df1ad7f39c576f944d"
+                        "sha512": "5ccc5a758a5c47dd8345e23c3395717d95feb3607c34dfe64fa40f07666966d4d4e4f48f4d87322f8be482cddf6b4d3ac2b848d33f54871aa658df1e8432e08e",
+                        "sha1": "b929671a2e64c0fe8c125b6186c9b2e8f34500e2"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1344429,
-                    "date_published": "2026-08-31T19:36:45.795543Z"
+                    "size": 1344549,
+                    "date_published": "2026-12-07T22:54:39.449669Z"
                 }
             ]
         },
@@ -3545,7 +3545,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.33+26.2.jar",
+                    "file_name": "polydium-1.4.37+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3553,20 +3553,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/s7Rcwocy/polydium-1.4.33+26.2.jar",
-                    "id": "s7Rcwocy",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/U6CHvG4N/polydium-1.4.37+26.2.jar",
+                    "id": "U6CHvG4N",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "a263c047f6d23a257250ad269a7c2cd640c8185cb15b0684dc622e2abc8435fe5f8315b8abf61a5e9d621af837b09e8d02d6f79e4be23eddfe6c5d33ae130ccd",
-                        "sha1": "067a662cba7179472b77436f86ebccd0cd3d0ac8"
+                        "sha512": "7c849481ccc68910cada7f10a100bbf82f6b3af47bcfe695896c8a24e43258e9ff6fe5e26b2f9e4eeb07f68aee648e755f84b6b20f620d8d938d3e2da5700384",
+                        "sha1": "acc73f988c8962cbfc81740a62a6bdf9097b2f73"
                     },
-                    "required_dependencies": [
-                        "Ha28R6CL",
-                        "AibBIVmj",
-                        "P7dR8mSH"
-                    ],
-                    "size": 1391115,
-                    "date_published": "2026-12-06T00:49:51.359560Z"
+                    "required_dependencies": [],
+                    "size": 1403060,
+                    "date_published": "2026-12-07T20:00:01.558846Z"
                 }
             ]
         },
@@ -3669,7 +3665,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reeses-sodium-options-fabric-2.2.7-beta.1+mc26.2.jar",
+                    "file_name": "reeses-sodium-options-fabric-2.2.7-beta.2+mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3677,18 +3673,18 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/8PUKPzU5/reeses-sodium-options-fabric-2.2.7-beta.1+mc26.2.jar",
-                    "id": "8PUKPzU5",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Tm740F87/reeses-sodium-options-fabric-2.2.7-beta.2+mc26.2.jar",
+                    "id": "Tm740F87",
                     "parent_id": "Bh37bMuy",
                     "hashes": {
-                        "sha512": "978732eb58c4273235245c9b23623fc035d9277734644be34604eaed8c2a59298d08998fdfefe62f141e3aadd03110dc30884a154c355d5519706b860e356e6d",
-                        "sha1": "21b097b89781c46b06dc90811fef62dae7292cb3"
+                        "sha512": "8e81b03a25ea00941e7c5ae8410b7a7823f8d7add85b40c12c1566bebefac6645421759090a70010f30938bfb39b1966697ccd64c69d9d45e06fa3268ca62c7e",
+                        "sha1": "835502b68ad9aa02d8e3f28d857537f435e00279"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 265343,
-                    "date_published": "2026-11-24T23:57:40.797661Z"
+                    "size": 268341,
+                    "date_published": "2026-12-07T17:43:14.547547Z"
                 }
             ]
         },
@@ -3750,7 +3746,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Resourcify (26.2-fabric)-1.8.7.jar",
+                    "file_name": "Resourcify (26.2-fabric)-1.8.8.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3758,19 +3754,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/BMSGqAJ7/Resourcify (26.2-fabric)-1.8.7.jar",
-                    "id": "BMSGqAJ7",
+                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/UUNk5kJS/Resourcify (26.2-fabric)-1.8.8.jar",
+                    "id": "UUNk5kJS",
                     "parent_id": "RLzHAoZe",
                     "hashes": {
-                        "sha512": "1b7d6ca9072b7e9012d4ecf01582ca565675410fb155f7e311ba835ba6177d965dc66a84080a6335030655da8bf2f9855c3e256a6f2d7f48685b90ba87562775",
-                        "sha1": "4690ceefb6e5cee3db5dab7594cf577df97ce3be"
+                        "sha512": "9e3566332957b8c44775d151098043ba6c30edc272c2afaedb534d8ccd8b3d62c84f30e18c57556775ed7151cf66f5ef6d73b4b607e7a0d104161fe99d0742c2",
+                        "sha1": "c6684670f4635f7ea040b0caf41dc394eead4da8"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 2865705,
-                    "date_published": "2026-09-28T16:15:38.580136Z"
+                    "size": 2901797,
+                    "date_published": "2026-12-07T15:21:24.419284Z"
                 }
             ]
         },
