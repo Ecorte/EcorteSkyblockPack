@@ -3053,7 +3053,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "OneConfig-26.2-fabric-1.11.0.jar",
+                    "file_name": "OneConfig-26.2-fabric-1.11.1.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3061,20 +3061,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/7br1j3mt/OneConfig-26.2-fabric-1.11.0.jar",
-                    "id": "7br1j3mt",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/wfKhn6VF/OneConfig-26.2-fabric-1.11.1.jar",
+                    "id": "wfKhn6VF",
                     "parent_id": "AibBIVmj",
                     "hashes": {
-                        "sha512": "c4c9bed3005f175eda542ca926a007453c5ada8a5335a18fc2f693f5054d2ed6a6667f7cc8173023c09aa658f1f57f1f8fa5387b95bc67ebfe44c315f8224626",
-                        "sha1": "05b9335493ab807bcaf4a58bf0d18f4e39301539"
+                        "sha512": "e601631905049d7cdaa76e5587024a52fcfbef7d5fd283c4ede0003eb5f9b2dc7a7030f92dc9d925eb4949cddf094abdf40901d060fedb5c8ce3d5b0e2680000",
+                        "sha1": "0a4e7ae37c504c376ccd1fada00e16e175794fa3"
                     },
                     "required_dependencies": [
-                        "eHe8QhtD",
+                        "P7dR8mSH",
                         "Ha28R6CL",
-                        "P7dR8mSH"
+                        "eHe8QhtD"
                     ],
-                    "size": 15057132,
-                    "date_published": "2026-12-05T16:24:46.482773Z"
+                    "size": 15193290,
+                    "date_published": "2026-12-07T03:07:11.194174Z"
                 }
             ]
         },
