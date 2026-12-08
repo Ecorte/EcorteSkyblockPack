@@ -3560,7 +3560,11 @@
                         "sha512": "7c849481ccc68910cada7f10a100bbf82f6b3af47bcfe695896c8a24e43258e9ff6fe5e26b2f9e4eeb07f68aee648e755f84b6b20f620d8d938d3e2da5700384",
                         "sha1": "acc73f988c8962cbfc81740a62a6bdf9097b2f73"
                     },
-                    "required_dependencies": [],
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "AibBIVmj",
+                        "Ha28R6CL"
+                    ],
                     "size": 1403060,
                     "date_published": "2026-12-07T20:00:01.558846Z"
                 }
@@ -4360,24 +4364,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-fabric-0.9.4-beta.1+mc26.2.jar",
+                    "file_name": "sodium-fabric-0.9.4+mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Ql1mFeyg/sodium-fabric-0.9.4-beta.1+mc26.2.jar",
-                    "id": "Ql1mFeyg",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4+mc26.2.jar",
+                    "id": "ptevCkYt",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "2f5c69b7b31283ffe6c85c93964e763ffd72886e77ef76b0689e346f3a3cdeb7c4166d51bd811f80e247716d2276fd4099c2b3b9569ab6d1c522109590ac025c",
-                        "sha1": "9cffb29a9b1799ebee2fdbca4b893bb458729fef"
+                        "sha512": "2785909f8c834ea867084af1b5b172be770e59e015dacacff9cf3ba36b152fc80646353f5a93cadd03ab23833d3093c8be520267545dac8b6abc0addc57da40a",
+                        "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b"
                     },
                     "required_dependencies": [],
-                    "size": 1919212,
-                    "date_published": "2026-11-24T21:25:38.899828Z"
+                    "size": 1919209,
+                    "date_published": "2026-12-08T00:22:24.417245Z"
                 }
             ]
         },
