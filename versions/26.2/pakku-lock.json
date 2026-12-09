@@ -874,7 +874,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "CustomScoreboard-1.14.0-26.2.jar",
+                    "file_name": "CustomScoreboard-1.14.1-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -882,19 +882,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/5PEps26W/CustomScoreboard-1.14.0-26.2.jar",
-                    "id": "5PEps26W",
+                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/JIYpYyYC/CustomScoreboard-1.14.1-26.2.jar",
+                    "id": "JIYpYyYC",
                     "parent_id": "fpb5uaJt",
                     "hashes": {
-                        "sha512": "df5ecfdd1c1884ea4e3dbd934bdef6dc59a3c6acc92120129e80f5dd931c6dc45a858a2fc8ad83d88c3b6aefa1980ca27ec128d1e5ad33c2ecab1ced7fb80c21",
-                        "sha1": "5333862503d5e2e76571e0cf9251ee8125660ac3"
+                        "sha512": "59788ee0511fcd344b1a557f9534c0029bfa471c088c05a897e644bc306f667642c1ab032eac38d1fbde9bc859ddcefe01af7146316a650510949bfbb5000cda",
+                        "sha1": "372eafa769d288095081260ece9b5e6a6f9cbaee"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 10091118,
-                    "date_published": "2026-12-08T15:25:11.867309Z"
+                    "size": 10110511,
+                    "date_published": "2026-12-09T13:34:04.237361Z"
                 }
             ]
         },
@@ -1373,7 +1373,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Feesh-1.19.0+26.2-fabric.jar",
+                    "file_name": "Feesh-1.20.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1381,19 +1381,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/r9HYCnYa/Feesh-1.19.0+26.2-fabric.jar",
-                    "id": "r9HYCnYa",
+                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/IwmXIcen/Feesh-1.20.0+26.2-fabric.jar",
+                    "id": "IwmXIcen",
                     "parent_id": "QCpogurE",
                     "hashes": {
-                        "sha512": "47cc976d582b44c8d4f8318f45d2c246ab6ec60d4823a387fdc39251d1545a8bc067e2905832319c1908ed71be88abbce7dfd5a1ab1ccc144124cbbe44532402",
-                        "sha1": "6d5e1cb51f40f0b62784deb6b76ddb667e5114f3"
+                        "sha512": "42ca157021613ba811816f48dd8ce505647c9756f5c48582bdbdad1328f9393c63e96282289db2ce73edbb796678a49940af07a9f8bc7e5d24c7554f8f52f54b",
+                        "sha1": "e598c518d251ef98a9c80bd1ae6ec59ca812164d"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 3083617,
-                    "date_published": "2026-12-06T15:41:34.147624Z"
+                    "size": 3086661,
+                    "date_published": "2026-12-09T16:55:44.632226Z"
                 }
             ]
         },
@@ -1800,7 +1800,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "iconographic-1.0.0-beta.6-26.2+b83b318a.jar",
+                    "file_name": "iconographic-1.0.0-beta.7-26.2+c8ef76e7.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1808,19 +1808,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/EKNaKNrS/iconographic-1.0.0-beta.6-26.2+b83b318a.jar",
-                    "id": "EKNaKNrS",
+                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/2ThPuuMa/iconographic-1.0.0-beta.7-26.2+c8ef76e7.jar",
+                    "id": "2ThPuuMa",
                     "parent_id": "jrPpQCNN",
                     "hashes": {
-                        "sha512": "2d3f6c32f1875394ce217f34e4c6107f3a321defe56c81d9d749611b9bbbf2e76fe0aef449081732c6c3f01c9b0873eb661c81e957282798f40b63d090083d33",
-                        "sha1": "392e49c25e0c40f2d0d44d8a7d9fbced8f5510c6"
+                        "sha512": "953ec8df0fa9c7cdc682884152ef0a020afc5da4f3518bf344dbc40daedb93afd1beccc9e06592234d4c417c0eeb6259d6adf51647c53b07ae965dc525ccdccd",
+                        "sha1": "1046d638b4f95840f86b7e4e2fb38f591eb487c0"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 9386025,
-                    "date_published": "2026-11-03T19:13:58.939195Z"
+                    "size": 10119929,
+                    "date_published": "2026-12-09T16:08:49.174162Z"
                 }
             ]
         },
@@ -1840,7 +1840,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Ixeris-4.6.11+26.2-fabric.jar",
+                    "file_name": "Ixeris-4.7.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1849,16 +1849,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/qXHd9Vb4/Ixeris-4.6.11+26.2-fabric.jar",
-                    "id": "qXHd9Vb4",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GHFz19oD/Ixeris-4.7.0+26.2-fabric.jar",
+                    "id": "GHFz19oD",
                     "parent_id": "p8RJPJIC",
                     "hashes": {
-                        "sha512": "cfab4089bc5b14ced83e555c8c675c753217b199cc1e87560d04f5af303fb00fa8f8f041667204553395f91659634f99cd4309e63584e9baad63ff19a0d88adb",
-                        "sha1": "4163028d374ac1674daed4e317915445faf97c5a"
+                        "sha512": "faeb0674a59c84d37e48608a22dbca8863449fac21af366535aae9ec48fb2ffe6a1cf665e0f5d7742e1602cf476b7b71aac18ddfb6cdf826dbff397d1dd7a576",
+                        "sha1": "2327effb6f7f36cc9a9a19d3fbc6c01c761f826f"
                     },
                     "required_dependencies": [],
-                    "size": 772000,
-                    "date_published": "2026-10-31T07:04:20.940893Z"
+                    "size": 772364,
+                    "date_published": "2026-12-09T15:38:26.317120Z"
                 }
             ]
         },
@@ -2468,7 +2468,23 @@
                         "26.3-snapshot-7",
                         "26.3-snapshot-8",
                         "26.3-snapshot-9",
-                        "26w14a"
+                        "26w14a",
+                        "26.4",
+                        "26.4-rc-2",
+                        "26.4-rc-1",
+                        "26.4-pre-3",
+                        "26.4-pre-2",
+                        "26.4-pre-1",
+                        "26.4-snapshot-10",
+                        "26.4-snapshot-9",
+                        "26.4-snapshot-8",
+                        "26.4-snapshot-7",
+                        "26.4-snapshot-6",
+                        "26.4-snapshot-5",
+                        "26.4-snapshot-4",
+                        "26.4-snapshot-3",
+                        "26.4-snapshot-2",
+                        "26.4-snapshot-1"
                     ],
                     "loaders": [
                         "fabric",
@@ -2924,7 +2940,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "NopoMod-2.8.0-26.2.jar",
+                    "file_name": "NopoMod-2.9.0-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2932,20 +2948,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/jygLhCKB/versions/JPChr8pl/NopoMod-2.8.0-26.2.jar",
-                    "id": "JPChr8pl",
+                    "url": "https://cdn.modrinth.com/data/jygLhCKB/versions/lwSYUmLN/NopoMod-2.9.0-26.2.jar",
+                    "id": "lwSYUmLN",
                     "parent_id": "jygLhCKB",
                     "hashes": {
-                        "sha512": "e53a0b3e55e11297ee0ac70e5124ce349922d9e4dc816319fc43bb75e1b14cd41b8b316bf5b818b61425fd74bd5f278a0e899506141ae950444620f8c8780d9f",
-                        "sha1": "1d7233d2519defec085dfb932ef044d838057100"
+                        "sha512": "eaee45faf772986a41917c62ab7e5a5614638f7a4ebb9764fe8369e4da75e75dd02031ffbfcadb3c5a8f2d91cfdbec231a74ffa3f88636e25e5fad2e998088af",
+                        "sha1": "038fd6ce0f2eefbc4f7a50d9c1d557a0a60bca88"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "1A2mKfBx",
                         "Ha28R6CL"
                     ],
-                    "size": 10444384,
-                    "date_published": "2026-12-06T23:20:08.420456Z"
+                    "size": 10444414,
+                    "date_published": "2026-12-09T14:46:13.523393Z"
                 }
             ]
         },
@@ -3668,7 +3684,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reeses-sodium-options-fabric-2.2.7+mc26.2.jar",
+                    "file_name": "reeses-sodium-options-fabric-2.2.9+mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3676,18 +3692,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/ZqqvXL1l/reeses-sodium-options-fabric-2.2.7+mc26.2.jar",
-                    "id": "ZqqvXL1l",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/fZ8fhgCc/reeses-sodium-options-fabric-2.2.9+mc26.2.jar",
+                    "id": "fZ8fhgCc",
                     "parent_id": "Bh37bMuy",
                     "hashes": {
-                        "sha512": "5a4c0b4fca35f53f7781819270272e0aaeaf0a0837ef34989ef293f20cdb69cba6292ff434ee143326f67a705ac35c77380a64dbe115c96fd16fc367d4a1fd6f",
-                        "sha1": "f55550e81dc70a08206c3a5f82dd1c4830dc4089"
+                        "sha512": "2e4d780069a9e09262cc11152c25bd6778715fa313c6e800c35f9b38da923a35fc83805498bd2b3f17f58c77aa3403ad26161cc7d7a42bbe7fe5a1fec11bccff",
+                        "sha1": "1340f15e6432f66eafe2e00689e3698e76cd83c4"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 268335,
-                    "date_published": "2026-12-08T12:49:44.348625Z"
+                    "size": 268482,
+                    "date_published": "2026-12-09T09:09:22.806511Z"
                 }
             ]
         },
