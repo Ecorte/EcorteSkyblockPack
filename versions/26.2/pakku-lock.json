@@ -26,7 +26,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+                    "file_name": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -34,18 +34,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/w5Ondgft/skinlayers3d-fabric-1.11.4-mc26.2.jar",
-                    "id": "w5Ondgft",
+                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/BbFGRqfa/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+                    "id": "BbFGRqfa",
                     "parent_id": "zV5r3pPn",
                     "hashes": {
-                        "sha512": "5af43c15abf07fb9792a86908ee213d388b611763ec2ec5c15bda695800fae3b07bba68cfe95abb360d427e0f2553d31a338057e8d76d15e6ee3ccf10bd92428",
-                        "sha1": "cf9125ed01ef2bb0b49c6e58f0d31a68630a3de3"
+                        "sha512": "4f0533958f9416e2001823c6b5f2f9706905a1cbc219dc28ac07d81a3c0561a8f53508acd68bfc72f6710415afa7e56dda13ae147f9cea4d2291538353c4f8f0",
+                        "sha1": "5ac1c61b8c143b55010a86538582131a01d7c575"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1892420,
-                    "date_published": "2026-10-18T17:15:07.014964Z"
+                    "size": 1893026,
+                    "date_published": "2026-12-09T20:44:43.651113Z"
                 }
             ]
         },
@@ -700,7 +700,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "confirmdisconnect-1.1.9+26.2-fabric.jar",
+                    "file_name": "confirmdisconnect-1.1.10+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -708,20 +708,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qyu2y7wG/versions/sNOlI9Yl/confirmdisconnect-1.1.9+26.2-fabric.jar",
-                    "id": "sNOlI9Yl",
+                    "url": "https://cdn.modrinth.com/data/qyu2y7wG/versions/Y6aBQEPp/confirmdisconnect-1.1.10+26.2-fabric.jar",
+                    "id": "Y6aBQEPp",
                     "parent_id": "qyu2y7wG",
                     "hashes": {
-                        "sha512": "ec81f0490552bd649eea17f9e44f4b3f8e0f791cb9df7aa89e5cdf2826c0a6e5a0a6569006060b42c0447e8773ec8edc35275f1c0c9a7d75f02d523985c3e132",
-                        "sha1": "30554fa715d28f7cc58e23ca148c36ce37bbd659"
+                        "sha512": "7a836f833d9633e6ab934c00bd1e9f9080ac6b7197bba42fda2499aeb197f489dfe90bbcc24c7fdab7a6ba779c22fc690887095c92494abf857b4b28036a9d2a",
+                        "sha1": "3553214ad888a707f7eda0bd411d5ab93152d8c4"
                     },
                     "required_dependencies": [
+                        "mOgUt4GM",
                         "1eAoo2KR",
-                        "P7dR8mSH",
-                        "mOgUt4GM"
+                        "P7dR8mSH"
                     ],
-                    "size": 153025,
-                    "date_published": "2026-09-18T05:02:40.981024Z"
+                    "size": 36457,
+                    "date_published": "2026-12-10T05:24:47.649051Z"
                 }
             ]
         },
@@ -2603,7 +2603,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modmenu-20.0.4.jar",
+                    "file_name": "modmenu-20.0.5.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2612,19 +2612,19 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
-                    "id": "6Y7arWuG",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+                    "id": "tYTaNv6M",
                     "parent_id": "mOgUt4GM",
                     "hashes": {
-                        "sha512": "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0",
-                        "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4"
+                        "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+                        "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "eXts2L7r"
                     ],
-                    "size": 858881,
-                    "date_published": "2026-11-30T07:59:57.753788Z"
+                    "size": 858928,
+                    "date_published": "2026-12-10T06:55:36.032367Z"
                 }
             ]
         },
@@ -3873,53 +3873,6 @@
             ]
         },
         {
-            "pakku_id": "ABMtPb69S3QqcdvU",
-            "pakku_links": [
-                "1R8IEDLC4Ngys6Bi"
-            ],
-            "type": "RESOURCE_PACK",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "dark-mode-skyblock"
-            },
-            "name": {
-                "modrinth": "SkyBlock Dark mode"
-            },
-            "id": {
-                "modrinth": "UldQM8wd"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Dark Skyblock v2.0c.cats.zip",
-                    "mc_versions": [
-                        "1.21.11",
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "minecraft"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/UldQM8wd/versions/QyZfTN7h/Dark Skyblock v2.0c.cats.zip",
-                    "id": "QyZfTN7h",
-                    "parent_id": "UldQM8wd",
-                    "hashes": {
-                        "sha512": "1dded566f5e344ee766f8786d73016a38ee6316409038a327f08e0bc5be497fbf41b3e293ca5e29be267e0e08c33f02417a03b52aabfd6495114a5fd720009cb",
-                        "sha1": "5a302775f63e632729e85347e5a3ce2df1212c64"
-                    },
-                    "required_dependencies": [
-                        "fc4wBpRx"
-                    ],
-                    "size": 122655,
-                    "date_published": "2026-06-13T21:43:29.230667Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "i5KvHyWCAe2GlXt9",
             "pakku_links": [
                 "SD1UEyaVaN4LoByC",
@@ -4138,6 +4091,53 @@
                     ],
                     "size": 13756702,
                     "date_published": "2026-12-05T19:51:09.491305Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ABMtPb69S3QqcdvU",
+            "pakku_links": [
+                "1R8IEDLC4Ngys6Bi"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "dark-mode-skyblock"
+            },
+            "name": {
+                "modrinth": "Skyblock Dark Mode"
+            },
+            "id": {
+                "modrinth": "UldQM8wd"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Dark Skyblock v2.0c.cats.zip",
+                    "mc_versions": [
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/UldQM8wd/versions/QyZfTN7h/Dark Skyblock v2.0c.cats.zip",
+                    "id": "QyZfTN7h",
+                    "parent_id": "UldQM8wd",
+                    "hashes": {
+                        "sha512": "1dded566f5e344ee766f8786d73016a38ee6316409038a327f08e0bc5be497fbf41b3e293ca5e29be267e0e08c33f02417a03b52aabfd6495114a5fd720009cb",
+                        "sha1": "5a302775f63e632729e85347e5a3ce2df1212c64"
+                    },
+                    "required_dependencies": [
+                        "fc4wBpRx"
+                    ],
+                    "size": 122655,
+                    "date_published": "2026-06-13T21:43:29.230667Z"
                 }
             ]
         },
