@@ -1289,7 +1289,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fast-ip-ping-v1.0.12-mc26.2.jar",
+                    "file_name": "fast-ip-ping-v1.0.13-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1299,16 +1299,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/uA3MAgMy/fast-ip-ping-v1.0.12-mc26.2.jar",
-                    "id": "uA3MAgMy",
+                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/3wsfZPOy/fast-ip-ping-v1.0.13-mc26.2.jar",
+                    "id": "3wsfZPOy",
                     "parent_id": "9mtu0sUO",
                     "hashes": {
-                        "sha512": "7d1aef1ff9c688bdb2859e25e7da634f61d511366c1c4d38ac6ca57fa46fa37792bde12cb47a35880ad9f5d232b67551fe74baab506c1a46b3ae164e2c3921e4",
-                        "sha1": "94fd6ea5f9f70bd385b2f0174e3856ca688b519f"
+                        "sha512": "b22b0b06c35738d1f324b1b788c50d2423b9c53c4a1e50836114ada54345674792eeff292b0f5db6ec269b8e9000b426c8a7ba0b033e22a01255404d68de08e7",
+                        "sha1": "3445a53d43fecb52c61120f1b15dc069c1cb9863"
                     },
                     "required_dependencies": [],
-                    "size": 11320,
-                    "date_published": "2026-09-17T17:26:08.390579Z"
+                    "size": 11321,
+                    "date_published": "2026-12-11T17:52:56.165776Z"
                 }
             ]
         },
@@ -3561,7 +3561,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.39+26.2.jar",
+                    "file_name": "polydium-1.4.42+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3569,20 +3569,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/xmqYnnsI/polydium-1.4.39+26.2.jar",
-                    "id": "xmqYnnsI",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/tX7saNZM/polydium-1.4.42+26.2.jar",
+                    "id": "tX7saNZM",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "21674e83356f89bca259881b4cadaf99febb237e00290c11be87d9acacee2f30389bb6e1cefdf166360a7cc90be72d29fff204ad311acb1b495e398f861a5db3",
-                        "sha1": "38c7f478deb8c09fd19eb922b785add26fe496e9"
+                        "sha512": "23ded855131b9de621d553fe0e409eb7f923c004987244e8461ab0f694e5c40db5ca4b5d1f29616e9e34615dc1b2b901647e98585f09b28117ffdc8340339081",
+                        "sha1": "701631fc0adc714f8a9b96cb1f5408c10e837957"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
+                        "AibBIVmj",
                         "Ha28R6CL",
-                        "AibBIVmj"
+                        "P7dR8mSH"
                     ],
-                    "size": 1889017,
-                    "date_published": "2026-12-08T12:30:20.142273Z"
+                    "size": 1892165,
+                    "date_published": "2026-12-11T04:35:43.786064Z"
                 }
             ]
         },
@@ -4201,7 +4201,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1-beta.5+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1-beta.9+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4209,19 +4209,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/fRutX9cO/SBO-0.8.1-beta.5+26.2-fabric.jar",
-                    "id": "fRutX9cO",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/5ct3yDrh/SBO-0.8.1-beta.9+26.2-fabric.jar",
+                    "id": "5ct3yDrh",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "ad6f01a887823ff462208a58ebcb7fdcec75566282629ebaaa105afa148e528481c2acfb1226ab18c1eba8ee4727e3d897b8fb0ad7a109b07f90903d20084fc4",
-                        "sha1": "a369fe63cc72c57e2c84fdd2e4bfec83fe0dad74"
+                        "sha512": "0695641a728c2e59037a3dca05bcf609e6e99a3573332fea7a826cc804f1967bfefc16755e6c610593467f1018d37efda50b6cdc6d8b49bdba02bf1c71f4d7b5",
+                        "sha1": "5e40a655030df2462232a6fff9209fc773f9f247"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 8922028,
-                    "date_published": "2026-12-10T16:20:37.439132Z"
+                    "size": 8951320,
+                    "date_published": "2026-12-11T11:45:11.673808Z"
                 }
             ]
         },
