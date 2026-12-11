@@ -1629,7 +1629,8 @@
                         "26.2",
                         "26.1.2",
                         "26.1.1",
-                        "26.1"
+                        "26.1",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric"
@@ -4200,7 +4201,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1-beta.4+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1-beta.5+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4208,19 +4209,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/osjZN3Nm/SBO-0.8.1-beta.4+26.2-fabric.jar",
-                    "id": "osjZN3Nm",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/fRutX9cO/SBO-0.8.1-beta.5+26.2-fabric.jar",
+                    "id": "fRutX9cO",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "fca18765dd1983ebb081aae00acf7badebe9fd1dbd83183acfa2254c24804ef36368dd98305e424fefd03481ffcfbc9aa031161b4c4e8558b2d2460fafee87ba",
-                        "sha1": "eb73b32d9fc77ad6747849a8e563756ba81fed88"
+                        "sha512": "ad6f01a887823ff462208a58ebcb7fdcec75566282629ebaaa105afa148e528481c2acfb1226ab18c1eba8ee4727e3d897b8fb0ad7a109b07f90903d20084fc4",
+                        "sha1": "a369fe63cc72c57e2c84fdd2e4bfec83fe0dad74"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 8420405,
-                    "date_published": "2026-12-05T20:32:17.101260Z"
+                    "size": 8922028,
+                    "date_published": "2026-12-10T16:20:37.439132Z"
                 }
             ]
         },
