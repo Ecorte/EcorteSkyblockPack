@@ -3339,7 +3339,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polycompose-26.2-fabric-3.1.5.jar",
+                    "file_name": "polycompose-26.2-fabric-3.1.6.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3347,19 +3347,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/UjZKepCk/polycompose-26.2-fabric-3.1.5.jar",
-                    "id": "UjZKepCk",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/UOhnbaAb/polycompose-26.2-fabric-3.1.6.jar",
+                    "id": "UOhnbaAb",
                     "parent_id": "eHe8QhtD",
                     "hashes": {
-                        "sha512": "32a972b968f2f1a0f427bcaca9576875bcce80151488a00ef985a84986e9e013e3d9466ff426067a4ee82d21f996178dcb733ecd3edd0e3f3f36c5d194d8a63c",
-                        "sha1": "dfde021d5d352011a7f9f0b88daa9a0b0d40f5e1"
+                        "sha512": "f28d6f18a496ca9788c4749c7f1437b2872c55216b10f6471fa745e39db979ffa553e058dd67bef4a67140f589cf228d012364ceacb276ef7fc61f815d2a0773",
+                        "sha1": "397032f6aee7030c7f12ac6a3c19f863b031bb6a"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 15869018,
-                    "date_published": "2026-12-09T02:09:37.531812Z"
+                    "size": 15869020,
+                    "date_published": "2026-12-12T00:15:58.113278Z"
                 }
             ]
         },
@@ -3383,7 +3383,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polynametag-1.3.0+26.2.jar",
+                    "file_name": "polynametag-1.4.0+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3391,19 +3391,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/PXutbT4c/polynametag-1.3.0+26.2.jar",
-                    "id": "PXutbT4c",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/lX0i35J6/polynametag-1.4.0+26.2.jar",
+                    "id": "lX0i35J6",
                     "parent_id": "HK3p7LMj",
                     "hashes": {
-                        "sha512": "98a275edaf96b3e8f41ba8238337be684fa5e6a629a1e9872fd94900cdd3b79b0ec48392bae9c73fdb1a0cf7180a1cf812579b4d011e83fc5358df5ac6bfcbab",
-                        "sha1": "b32fef910a684f91b060b9f0cec8ae8e5556d185"
+                        "sha512": "089678898b864bf247e19098a8f8b7030e789d370c5a0750aa229648abdc7babf3ffa88a25f3a860457a788579773ddd36548286c490c41eae6e81c2f5eed2d7",
+                        "sha1": "8be8b018035e6b9db39030c6713aa9a7d893a194"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "AibBIVmj"
+                        "AibBIVmj",
+                        "Ha28R6CL"
                     ],
-                    "size": 95444,
-                    "date_published": "2026-11-30T15:18:33.511775Z"
+                    "size": 96616,
+                    "date_published": "2026-12-12T00:42:20.191828Z"
                 }
             ]
         },
@@ -4245,7 +4245,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyblocker-6.12.0-beta.1+26.2.jar",
+                    "file_name": "skyblocker-6.12.0-beta.2+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4253,19 +4253,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/peWo4EmW/skyblocker-6.12.0-beta.1+26.2.jar",
-                    "id": "peWo4EmW",
+                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/IIt5Crse/skyblocker-6.12.0-beta.2+26.2.jar",
+                    "id": "IIt5Crse",
                     "parent_id": "y6DuFGwJ",
                     "hashes": {
-                        "sha512": "c92d92e92be706472a46aba726ce2062d01a6e723ba764bca0c60d133e2c71139f1e15fdb8da8d9960fec69560af53c5d798ddc86aa1e6ecf7bd9d29162365c7",
-                        "sha1": "9e0d9813049c92fe3eb6d1ea601021b29e699980"
+                        "sha512": "75a1767d234a0620ada104569c7c74c1ebcc950bafb49ba940fd90ba332cab1cc0a1a6480f47282b9f920f21cfdaf2f9e3533f321450acfc0455450170eb07c6",
+                        "sha1": "9a6f120baddf6a6e9137749f03fb080e5b35eef6"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 20009824,
-                    "date_published": "2026-11-29T21:33:37.361342Z"
+                    "size": 20011976,
+                    "date_published": "2026-12-12T01:49:18.294161Z"
                 }
             ]
         },
