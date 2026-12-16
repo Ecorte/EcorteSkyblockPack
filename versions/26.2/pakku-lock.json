@@ -5043,29 +5043,30 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "!     §3defrosted §8[§f16x§8] [v1.4.1].zip",
+                    "file_name": "!     §3defrosted §8[§f16x§8] [v1.5].zip",
                     "mc_versions": [
-                        "1.21.10",
-                        "1.21.11",
-                        "26.1",
-                        "26.1.1",
+                        "26.3",
+                        "26.2",
                         "26.1.2",
-                        "26.2"
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10"
                     ],
                     "loaders": [
                         "minecraft"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NPzwNDRa/versions/qyBqNSLi/!     §3defrosted §8[§f16x§8] [v1.4.1].zip",
-                    "id": "qyBqNSLi",
+                    "url": "https://cdn.modrinth.com/data/NPzwNDRa/versions/YPwWOCGv/!     §3defrosted §8[§f16x§8] [v1.5].zip",
+                    "id": "YPwWOCGv",
                     "parent_id": "NPzwNDRa",
                     "hashes": {
-                        "sha512": "278be245a10704137c1bff5aed34dd1b917979939edab23f67f0153f356716d99885d7a5ff313368bc19c12b4c219847a22fc6815db55788cc9b46118840ea40",
-                        "sha1": "3d7d0f8c1dfbb1585d1e2d05b90e654919b2cde6"
+                        "sha512": "c0c735dd7c0a0fff7f876bd4c37435d7efe9efcf5eec5bb7c8f60aef3bc8e1806b435120dba5d1fc2bef0d70f692615bf9fd2e5b7d11f6c5b6b73aff4704818c",
+                        "sha1": "9e50ff953cb3695ee4a4c7bd79765dc4e4f7ef6e"
                     },
                     "required_dependencies": [],
-                    "size": 19843875,
-                    "date_published": "2026-07-24T01:51:40.758109Z"
+                    "size": 19843881,
+                    "date_published": "2026-12-16T01:03:37.824652Z"
                 }
             ]
         },
