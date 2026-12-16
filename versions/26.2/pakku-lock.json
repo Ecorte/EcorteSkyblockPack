@@ -3562,7 +3562,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.44+26.2.jar",
+                    "file_name": "polydium-1.4.45+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3570,20 +3570,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/SpfvdRvW/polydium-1.4.44+26.2.jar",
-                    "id": "SpfvdRvW",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/h9fDjhsm/polydium-1.4.45+26.2.jar",
+                    "id": "h9fDjhsm",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "922307c5872aa3729794420333d3d81fae11cbd8f92759c5f4e8a265e8bc105518d5f213eeee77e66c2cc0c913ac23a74aeec82d1cb1ec991f5b449ec671f4a1",
-                        "sha1": "487682bd12ed335f78e7df19d39dffdcbfd9958c"
+                        "sha512": "e4f1fff1c5ddc4a54411e6bede52eb8b8f4c9dece4c6d4eb7a1299b226d493f36af7e1adda4742ee60c4fddb9279ac7751cd40c143269166d542eb0fbb3401b4",
+                        "sha1": "2201018a5ea21fef43d161bb88d5f63038c0318e"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
                         "AibBIVmj",
+                        "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 1917020,
-                    "date_published": "2026-12-15T17:03:13.718105Z"
+                    "size": 1924776,
+                    "date_published": "2026-12-16T18:00:39.300529Z"
                 }
             ]
         },
@@ -4591,7 +4591,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "stella-1.0.7+26.2.jar",
+                    "file_name": "stella-1.0.8+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4599,16 +4599,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/GQVroqJM/stella-1.0.7+26.2.jar",
-                    "id": "GQVroqJM",
+                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/YVdZUrvd/stella-1.0.8+26.2.jar",
+                    "id": "YVdZUrvd",
                     "parent_id": "ZSWJelST",
                     "hashes": {
-                        "sha512": "ffb2fc68417c51105a19592489f70518ad45011d3d9f65175582af1cd1b0e85d454eef797c0834338e998d344a94f2458251600d5242346e55941e8aac802eb4",
-                        "sha1": "f2ff963beb7f0d547b72534eb61e0df3c36a9876"
+                        "sha512": "dfedea0359588a7a85403fbe7b553616c50b6440db37bb82c5ef52abacf90a5421adc97ffa1f1f3a9eb98a7d5271af7b9bb1feeb3c0b5552c7793c3ef8386232",
+                        "sha1": "0b156fea9772599e22ef99d0aabd1eacd19bb843"
                     },
                     "required_dependencies": [],
-                    "size": 7919344,
-                    "date_published": "2026-11-22T18:49:20.639195Z"
+                    "size": 7942165,
+                    "date_published": "2026-12-16T18:21:16.205987Z"
                 }
             ]
         },
@@ -5005,7 +5005,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entity_texture_features-7.2.9-26.2-fabric.jar",
+                    "file_name": "entity_texture_features-7.2.10-26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -5014,16 +5014,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/iq30A0VU/entity_texture_features-7.2.9-26.2-fabric.jar",
-                    "id": "iq30A0VU",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/I0fV5XJa/entity_texture_features-7.2.10-26.2-fabric.jar",
+                    "id": "I0fV5XJa",
                     "parent_id": "BVzZfTc1",
                     "hashes": {
-                        "sha512": "a742c6694e81f0804cdd7a1a8f2de8b1a24cda96298c2eda1c1a5a836aa6ab2e03aa601afd9ce95327a59bec635077083fad939d065b00864c1c1c8612716895",
-                        "sha1": "84e842bf8410ba2487334f4cde9f8a0c6c5ef19b"
+                        "sha512": "32bb10329c80574fbc55d5f0e883bb7e1504b629bddace49f244062fd786ae4460d32826bd5f71b40fcc72f342a1200a4d1694014081e7a1ca204d037d1dd259",
+                        "sha1": "5a17ef3588cdaed0183bae69827b1a56ed26e21a"
                     },
                     "required_dependencies": [],
-                    "size": 808937,
-                    "date_published": "2026-12-09T00:03:51.715435Z"
+                    "size": 826405,
+                    "date_published": "2026-12-16T09:54:32.137171Z"
                 }
             ]
         },
