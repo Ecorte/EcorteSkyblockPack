@@ -3159,7 +3159,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-1.2.17.jar",
+                    "file_name": "obe+26.2-1.2.18.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3168,18 +3168,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/UoRE9e4a/obe+26.2-1.2.17.jar",
-                    "id": "UoRE9e4a",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/8J3hrxZl/obe+26.2-1.2.18.jar",
+                    "id": "8J3hrxZl",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "7b2347d9c2c115730afaa4c7b997889afe55f60fefb70259696c297e69331e15b66dbb8bf27197417f9d05f8d66e17f47463bf916c187c86d1b2e7b821cc6f6f",
-                        "sha1": "2a49d537493b28e6195bc8f59e8cc540a47777a1"
+                        "sha512": "d9574009d8738dc2b5eb6bc771f70f61f1dedb3e58850c561731a52fbcc8a0e57afdf0e1fc14240400a9c75da46f35c634edb82c4dbd44c7e8631bab864413f2",
+                        "sha1": "5bb8c795c63ec96f6691e95707bb8711a4d251f3"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 260481,
-                    "date_published": "2026-12-06T10:33:18.676723Z"
+                    "size": 260525,
+                    "date_published": "2026-12-16T21:22:41.257499Z"
                 }
             ]
         },
