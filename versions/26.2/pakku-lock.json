@@ -3070,7 +3070,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "OneConfig-26.2-fabric-1.12.0.jar",
+                    "file_name": "OneConfig-26.2-fabric-1.12.1.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3078,20 +3078,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/ys0Ko7BC/OneConfig-26.2-fabric-1.12.0.jar",
-                    "id": "ys0Ko7BC",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/g8yErvzM/OneConfig-26.2-fabric-1.12.1.jar",
+                    "id": "g8yErvzM",
                     "parent_id": "AibBIVmj",
                     "hashes": {
-                        "sha512": "c4712c9a5eb03e863055fea15cc28485d35f5627ca84e780fdf75ba367e31beae27ccbf954a14cbeafc2ea1a9d7f19a1076f0abfd49c8a849584012701298275",
-                        "sha1": "b14363c8b1ee48b4f32e7d15b51192e93485db79"
+                        "sha512": "715f9c25ac31cb241bad8e8a2a4740744a1880745e536353da64c97c4fc346cd88988eb8c884af7c28450fb1880a033dafe2853d624dc385888a846b99d68ad3",
+                        "sha1": "efa00f5f8fd5c4981ae6e39eeb414dfcf341a644"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
-                        "P7dR8mSH",
-                        "eHe8QhtD"
+                        "eHe8QhtD",
+                        "P7dR8mSH"
                     ],
-                    "size": 15226115,
-                    "date_published": "2026-12-15T15:24:54.196790Z"
+                    "size": 15226499,
+                    "date_published": "2026-12-17T02:10:28.149747Z"
                 }
             ]
         },
@@ -3562,7 +3562,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.45+26.2.jar",
+                    "file_name": "polydium-1.4.46+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3570,20 +3570,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/h9fDjhsm/polydium-1.4.45+26.2.jar",
-                    "id": "h9fDjhsm",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/RjL3uWSM/polydium-1.4.46+26.2.jar",
+                    "id": "RjL3uWSM",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "e4f1fff1c5ddc4a54411e6bede52eb8b8f4c9dece4c6d4eb7a1299b226d493f36af7e1adda4742ee60c4fddb9279ac7751cd40c143269166d542eb0fbb3401b4",
-                        "sha1": "2201018a5ea21fef43d161bb88d5f63038c0318e"
+                        "sha512": "101c86a6af9492db635ccdb667ed00de34a7afeec3148b9916e1ef2c9e8427faee55c8307afca7e2be7999122be0a9676d3ac585e7f563b33eff65d0150bd61b",
+                        "sha1": "644cfed7ab7b24ac57e64a20d29c3ba7c016ec85"
                     },
                     "required_dependencies": [
+                        "P7dR8mSH",
                         "AibBIVmj",
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
-                    "size": 1924776,
-                    "date_published": "2026-12-16T18:00:39.300529Z"
+                    "size": 1957091,
+                    "date_published": "2026-12-17T04:56:44.683421Z"
                 }
             ]
         },
