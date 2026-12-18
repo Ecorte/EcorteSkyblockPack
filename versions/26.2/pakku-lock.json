@@ -1374,7 +1374,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Feesh-1.20.0+26.2-fabric.jar",
+                    "file_name": "Feesh-1.21.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1382,19 +1382,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/IwmXIcen/Feesh-1.20.0+26.2-fabric.jar",
-                    "id": "IwmXIcen",
+                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/7cwMSJuj/Feesh-1.21.0+26.2-fabric.jar",
+                    "id": "7cwMSJuj",
                     "parent_id": "QCpogurE",
                     "hashes": {
-                        "sha512": "42ca157021613ba811816f48dd8ce505647c9756f5c48582bdbdad1328f9393c63e96282289db2ce73edbb796678a49940af07a9f8bc7e5d24c7554f8f52f54b",
-                        "sha1": "e598c518d251ef98a9c80bd1ae6ec59ca812164d"
+                        "sha512": "e60c905ac5ee1d4ea6b6d20e4bb8a57a4e559d56ed73e781a53a44aa0fcfe79dce3132ee712b9fc86ae60466c4f5443ae3ad507341a81c6d49a7fc9aa5fa0a89",
+                        "sha1": "3c99b36989c3ef2a7bc69073e6bd511a92f12933"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 3086661,
-                    "date_published": "2026-12-09T16:55:44.632226Z"
+                    "size": 3134708,
+                    "date_published": "2026-12-17T23:29:35.903795Z"
                 }
             ]
         },
