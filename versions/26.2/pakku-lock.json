@@ -3204,7 +3204,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "overflowparticles-1.2.9+26.2.jar",
+                    "file_name": "overflowparticles-1.2.11+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3212,20 +3212,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/NiPcu3FX/overflowparticles-1.2.9+26.2.jar",
-                    "id": "NiPcu3FX",
+                    "url": "https://cdn.modrinth.com/data/61g97TVF/versions/3DlPqz2m/overflowparticles-1.2.11+26.2.jar",
+                    "id": "3DlPqz2m",
                     "parent_id": "61g97TVF",
                     "hashes": {
-                        "sha512": "279b0d9857a4dd60978e6714059dfdee9ae7956504db8258980edbfdc231854aa9d85550c1bc5ba1141f4674b2796e0512ff38fb50ee7459a61454d8733adbdd",
-                        "sha1": "2f2b322835fcdcebd55592f0b653f68d9bef0d6c"
+                        "sha512": "3c3453550307d81901ea149085f656f3c46cfb1fec1ac9414b61609a352050eaf17a0561ab993678682cb26481d59ac0cfbae4848e885795708a996873c58627",
+                        "sha1": "7e05faa6d6dfe02989995f0e564e6e7f1bf65041"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
                         "P7dR8mSH",
+                        "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 138725,
-                    "date_published": "2026-12-08T11:28:05.165771Z"
+                    "size": 140462,
+                    "date_published": "2026-12-18T17:59:42.933577Z"
                 }
             ]
         },
@@ -4203,27 +4203,27 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1-beta.9+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/5ct3yDrh/SBO-0.8.1-beta.9+26.2-fabric.jar",
-                    "id": "5ct3yDrh",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/WU4EUiGu/SBO-0.8.1+26.2-fabric.jar",
+                    "id": "WU4EUiGu",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "0695641a728c2e59037a3dca05bcf609e6e99a3573332fea7a826cc804f1967bfefc16755e6c610593467f1018d37efda50b6cdc6d8b49bdba02bf1c71f4d7b5",
-                        "sha1": "5e40a655030df2462232a6fff9209fc773f9f247"
+                        "sha512": "14548255f93f23f67c12300bb8ef1b3b8c397fab75cfc4c8b9b2bc7d562655aefde92a1eab3c238c84fdad92d6841b40920c2f1fa4ff7b46d9d4ff5e7b31b845",
+                        "sha1": "5e4593925e56736fca7ec282ffcf47b551998281"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 8951320,
-                    "date_published": "2026-12-11T11:45:11.673808Z"
+                    "size": 9464637,
+                    "date_published": "2026-12-18T15:34:22.002382Z"
                 }
             ]
         },
