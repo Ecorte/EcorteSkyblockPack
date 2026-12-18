@@ -830,7 +830,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cwb-5.0.0+26.2.jar",
+                    "file_name": "cwb-5.0.1+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -841,16 +841,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/ZM0HUAhK/cwb-5.0.0+26.2.jar",
-                    "id": "ZM0HUAhK",
+                    "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/pnJbjYmg/cwb-5.0.1+26.2.jar",
+                    "id": "pnJbjYmg",
                     "parent_id": "ETlrkaYF",
                     "hashes": {
-                        "sha512": "ccd86e34dc252d59ec8ef5bbba0fb7f23f04facc4028e07b0bb6e8e0cf19b27c94a4c355886f9addd0a472ede0b21d19f95626fffb0b1ee4ce3d005b210e4cce",
-                        "sha1": "6114afaa2b54bdc79bf8dba1630ac1221f02522b"
+                        "sha512": "db70342648350872584b7258919e866fab2f9aeb2d3e9f28c214fe437f7c3ea5940971dd5f5e320f8bb1bf68e4cfbe79cf01ae246b479edbec15bad8ea0abd70",
+                        "sha1": "273155ae3c0a19c1eb62a8e4209ae9fc678b8f06"
                     },
                     "required_dependencies": [],
-                    "size": 95279,
-                    "date_published": "2026-10-24T12:31:52.231677Z"
+                    "size": 94646,
+                    "date_published": "2026-12-18T06:45:59.923252Z"
                 }
             ]
         },
