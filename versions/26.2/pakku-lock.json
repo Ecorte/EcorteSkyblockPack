@@ -116,7 +116,8 @@
                         "26.1.2",
                         "26.2",
                         "26.3",
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -3341,7 +3342,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polycompose-26.2-fabric-3.2.1.jar",
+                    "file_name": "polycompose-26.2-fabric-3.2.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3349,19 +3350,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/tcGSwP0x/polycompose-26.2-fabric-3.2.1.jar",
-                    "id": "tcGSwP0x",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/9Y73ZzHw/polycompose-26.2-fabric-3.2.2.jar",
+                    "id": "9Y73ZzHw",
                     "parent_id": "eHe8QhtD",
                     "hashes": {
-                        "sha512": "e461e63d43b3d789c2b1bff4145ca7023ec1de473103c2f19180c230bbc259228d249cc12593282004408b3dabbfe637cfc5e5e667dc178a53f1d42a898d2d08",
-                        "sha1": "edbc938fff1ef0bbe13efa93246c97ba0fd8862b"
+                        "sha512": "ba328ddb4d1f1b0c52878e0da907065be35a0aa593be20f45a996d19f8b1d714b1ccc740e5550c4ccb0d5d6ee1a83f1b69af2a7563fec082a73d56391cef13d0",
+                        "sha1": "3d19ccf8d2103b9b758ff16a1b47e860cd3247ac"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 15948093,
-                    "date_published": "2026-12-15T14:58:24.476793Z"
+                    "size": 15947916,
+                    "date_published": "2026-12-19T18:10:04.126440Z"
                 }
             ]
         },
