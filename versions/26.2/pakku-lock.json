@@ -4968,7 +4968,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entity_model_features-3.3.16-26.2-fabric.jar",
+                    "file_name": "entity_model_features-3.3.17-26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4977,18 +4977,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/lr2Ko3JH/entity_model_features-3.3.16-26.2-fabric.jar",
-                    "id": "lr2Ko3JH",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/FYTQC7OW/entity_model_features-3.3.17-26.2-fabric.jar",
+                    "id": "FYTQC7OW",
                     "parent_id": "4I1XuqiY",
                     "hashes": {
-                        "sha512": "2babe4dd69331b3f315aeb1580488427e40926f70a049c8eec6ffb6f7a3723d36672d3f7d03fb80fd6dd7591e79bbb83ca74d332111d3c5e990d3cd0fdb7fe65",
-                        "sha1": "487d1e251bf7abcca2fc5bd29c5047d939fe34e2"
+                        "sha512": "ccbe5bd453342ba8072817493de27ecff0173f780b11b7a66028d5a3ce6c3217147a5fd6efaa57b5160f751fd0b40dcfba38c2d0288a081634ce24cf26d68601",
+                        "sha1": "10c7c8800577e2478be708fb19e624369a183f7f"
                     },
                     "required_dependencies": [
                         "BVzZfTc1"
                     ],
-                    "size": 686167,
-                    "date_published": "2026-12-09T00:29:54.833356Z"
+                    "size": 689620,
+                    "date_published": "2026-12-20T05:01:22.131839Z"
                 }
             ]
         },
@@ -5008,7 +5008,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entity_texture_features-7.2.10-26.2-fabric.jar",
+                    "file_name": "entity_texture_features-7.2.11-26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -5017,16 +5017,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/I0fV5XJa/entity_texture_features-7.2.10-26.2-fabric.jar",
-                    "id": "I0fV5XJa",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/CxBQGKxA/entity_texture_features-7.2.11-26.2-fabric.jar",
+                    "id": "CxBQGKxA",
                     "parent_id": "BVzZfTc1",
                     "hashes": {
-                        "sha512": "32bb10329c80574fbc55d5f0e883bb7e1504b629bddace49f244062fd786ae4460d32826bd5f71b40fcc72f342a1200a4d1694014081e7a1ca204d037d1dd259",
-                        "sha1": "5a17ef3588cdaed0183bae69827b1a56ed26e21a"
+                        "sha512": "4ee04e79f716f2d98d3719273e56d1a21029c408ef0e0b164fdc45e420fd66cf617fbafd4cf36b4c4187f82e3336455881e4ea3e9a2eea4d7c5261dd1944a0ab",
+                        "sha1": "28a1e7df69c9ac2f42b221187f6ba674825a47ff"
                     },
                     "required_dependencies": [],
-                    "size": 826405,
-                    "date_published": "2026-12-16T09:54:32.137171Z"
+                    "size": 830470,
+                    "date_published": "2026-12-20T04:36:07.810172Z"
                 }
             ]
         },
