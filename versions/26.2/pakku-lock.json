@@ -2698,7 +2698,8 @@
                         "26.1.2",
                         "26.2",
                         "26.3",
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -3564,7 +3565,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.4.46+26.2.jar",
+                    "file_name": "polydium-1.4.48+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3572,20 +3573,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/RjL3uWSM/polydium-1.4.46+26.2.jar",
-                    "id": "RjL3uWSM",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/VQzXLnkx/polydium-1.4.48+26.2.jar",
+                    "id": "VQzXLnkx",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "101c86a6af9492db635ccdb667ed00de34a7afeec3148b9916e1ef2c9e8427faee55c8307afca7e2be7999122be0a9676d3ac585e7f563b33eff65d0150bd61b",
-                        "sha1": "644cfed7ab7b24ac57e64a20d29c3ba7c016ec85"
+                        "sha512": "81ac12aeb12884b49d452c9d889864f1caf51cbd175474d482890075b2b4b2d473fbe5f305102a15b0bfe60f8ebb07fd2d898db322d00ba645399bb23c2c3c85",
+                        "sha1": "782260031950137ae6ae12f70d4a5e0c4774af0b"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
                         "AibBIVmj",
+                        "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 1957091,
-                    "date_published": "2026-12-17T04:56:44.683421Z"
+                    "size": 1968549,
+                    "date_published": "2026-12-20T01:15:47.580228Z"
                 }
             ]
         },
