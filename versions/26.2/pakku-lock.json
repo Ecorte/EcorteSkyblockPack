@@ -4249,7 +4249,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyblocker-6.12.0-beta.2+26.2.jar",
+                    "file_name": "skyblocker-6.12.0-beta.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4257,19 +4257,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/IIt5Crse/skyblocker-6.12.0-beta.2+26.2.jar",
-                    "id": "IIt5Crse",
+                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/QrTzE4Hz/skyblocker-6.12.0-beta.3+26.2.jar",
+                    "id": "QrTzE4Hz",
                     "parent_id": "y6DuFGwJ",
                     "hashes": {
-                        "sha512": "75a1767d234a0620ada104569c7c74c1ebcc950bafb49ba940fd90ba332cab1cc0a1a6480f47282b9f920f21cfdaf2f9e3533f321450acfc0455450170eb07c6",
-                        "sha1": "9a6f120baddf6a6e9137749f03fb080e5b35eef6"
+                        "sha512": "47db643f5fc6c78be31fde0cc717fe8cfc135cc5520ac0a75b04f7cce54f1fee5ecebaf10d723170a82dc3c47d38532bddf27a5b50d1d6578ad664d04ff40b8b",
+                        "sha1": "dd0f14660dccff2440e55b041f6e53efdbb7c74a"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 20011976,
-                    "date_published": "2026-12-12T01:49:18.294161Z"
+                    "size": 20015987,
+                    "date_published": "2026-12-21T18:58:01.000646Z"
                 }
             ]
         },
