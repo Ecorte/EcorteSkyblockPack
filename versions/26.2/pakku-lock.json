@@ -1127,7 +1127,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "evergreenhud-3.10.4+26.2.jar",
+                    "file_name": "evergreenhud-3.10.5+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1135,20 +1135,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/3boZUjdb/evergreenhud-3.10.4+26.2.jar",
-                    "id": "3boZUjdb",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/C4R5ZX8V/evergreenhud-3.10.5+26.2.jar",
+                    "id": "C4R5ZX8V",
                     "parent_id": "1yIQcc2b",
                     "hashes": {
-                        "sha512": "9e635ae58d3c4359d3e4b076208674e6bcc5301e6259a8869b22ed2bf3bb60745eea052d8a034beee165ec7add93dd65472a9a6916583d5a9f15cdb885858c3f",
-                        "sha1": "cc206fe9b2305cc1997581dd62e556edfbb5c6db"
+                        "sha512": "09fd0e7f2a54fd68243e50a21e9166a258897aee4bd3a662ab823044e8dc5922c6ce885c4aa50b9bae00625b677bd00578b867aed38c0ecc5e2eb15e13173834",
+                        "sha1": "2f74299abdac850fb6f6ef17ce26d7d401ac63c4"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
+                        "AibBIVmj",
                         "Ha28R6CL",
-                        "AibBIVmj"
+                        "P7dR8mSH"
                     ],
-                    "size": 1152159,
-                    "date_published": "2026-12-13T21:32:22.246666Z"
+                    "size": 1466054,
+                    "date_published": "2026-12-21T01:22:41.410486Z"
                 }
             ]
         },
