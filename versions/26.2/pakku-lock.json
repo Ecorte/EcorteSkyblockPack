@@ -4205,7 +4205,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1+26.2-fabric.jar",
+                    "file_name": "SBO-0.9.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4213,19 +4213,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/WU4EUiGu/SBO-0.8.1+26.2-fabric.jar",
-                    "id": "WU4EUiGu",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/npQJn04v/SBO-0.9.0+26.2-fabric.jar",
+                    "id": "npQJn04v",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "14548255f93f23f67c12300bb8ef1b3b8c397fab75cfc4c8b9b2bc7d562655aefde92a1eab3c238c84fdad92d6841b40920c2f1fa4ff7b46d9d4ff5e7b31b845",
-                        "sha1": "5e4593925e56736fca7ec282ffcf47b551998281"
+                        "sha512": "b28d3fa310f0a84477a437a38d2e7834fcddc1203f205b360420044c00605b281158835e2fafb8896a4f55ab049cd76a321315829e127e31798bc51257ed38fc",
+                        "sha1": "d65d30479490d5d250dd92b25f36876c4c03521f"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 9464637,
-                    "date_published": "2026-12-18T15:34:22.002382Z"
+                    "size": 9833817,
+                    "date_published": "2026-12-22T18:40:27.094430Z"
                 }
             ]
         },
