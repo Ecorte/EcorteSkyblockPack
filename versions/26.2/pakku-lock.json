@@ -452,7 +452,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chattweaks-1.2.5+26.2.jar",
+                    "file_name": "chattweaks-1.2.7+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -460,19 +460,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/MDmrUugw/chattweaks-1.2.5+26.2.jar",
-                    "id": "MDmrUugw",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/CpSjTJFQ/chattweaks-1.2.7+26.2.jar",
+                    "id": "CpSjTJFQ",
                     "parent_id": "8LNT47ZH",
                     "hashes": {
-                        "sha512": "ac4becd68b8c04f02f68818b0796339ed5642957b67de6f1240b28814916fa2c02d7ef18a1ab3ec11dbb8b63e51d3771a1080f2381171c71b37ebf24d03d22fe",
-                        "sha1": "1d00406c819bce20a92edcc7b21470a68fb8c9ea"
+                        "sha512": "330ed82a9bf41f5a7f5b78d36d172ab99372ddc85b7b3099fa5d0d386f759beefbcf48f1b300f05c9e1e1e177118b888ac942b25da0e2ffcedebbd1a7ce983c4",
+                        "sha1": "6f49d178bd3415ba94eb5adaf94c404806d3adab"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "P7dR8mSH"
                     ],
-                    "size": 106039,
-                    "date_published": "2026-11-29T13:22:58.178870Z"
+                    "size": 112778,
+                    "date_published": "2026-12-22T04:12:05.025520Z"
                 }
             ]
         },
