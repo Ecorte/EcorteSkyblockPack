@@ -875,7 +875,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "CustomScoreboard-1.14.1-26.2.jar",
+                    "file_name": "CustomScoreboard-1.14.2-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -883,19 +883,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/JIYpYyYC/CustomScoreboard-1.14.1-26.2.jar",
-                    "id": "JIYpYyYC",
+                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/ECL5WNAv/CustomScoreboard-1.14.2-26.2.jar",
+                    "id": "ECL5WNAv",
                     "parent_id": "fpb5uaJt",
                     "hashes": {
-                        "sha512": "59788ee0511fcd344b1a557f9534c0029bfa471c088c05a897e644bc306f667642c1ab032eac38d1fbde9bc859ddcefe01af7146316a650510949bfbb5000cda",
-                        "sha1": "372eafa769d288095081260ece9b5e6a6f9cbaee"
+                        "sha512": "f68f8d29214423c438cf6372eb95c45d65174c5635be1c90786fe3c8fe38754c038a9f52bde93238c196aaefc443c127ade28f6bdff58bee91b365033b0a3cdb",
+                        "sha1": "3de5d1a06bf5cc2f949378a92bc715c37ea97cd6"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 10110511,
-                    "date_published": "2026-12-09T13:34:04.237361Z"
+                    "size": 10423804,
+                    "date_published": "2026-12-22T20:07:22.056285Z"
                 }
             ]
         },
@@ -3387,7 +3387,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polynametag-1.5.0+26.2.jar",
+                    "file_name": "polynametag-1.5.1+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3395,19 +3395,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/R2nbe8nC/polynametag-1.5.0+26.2.jar",
-                    "id": "R2nbe8nC",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/JPUS4TOQ/polynametag-1.5.1+26.2.jar",
+                    "id": "JPUS4TOQ",
                     "parent_id": "HK3p7LMj",
                     "hashes": {
-                        "sha512": "82d8044917a13680455ea7a20c40f25cca122ebb2bb56d8c09baa7c1a5159ed41a89af6f538ff7baefb483494e8688fb74dbfe9cde864041621d648c85585820",
-                        "sha1": "360c7c32d50c9cc5f37b4797a788ac6da43303a9"
+                        "sha512": "92e3045de68d85b3de859c91bcf80942fdccd3dbfa0b7c70ec80bc864fc15be83817948865d8e4ca0237a7e1112a9438151f5182337a291c52637c18e0392e17",
+                        "sha1": "2803178abbfd52303b0d201a225326e59494385a"
                     },
                     "required_dependencies": [
-                        "AibBIVmj",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "AibBIVmj"
                     ],
-                    "size": 101159,
-                    "date_published": "2026-12-20T11:56:12.357070Z"
+                    "size": 102332,
+                    "date_published": "2026-12-22T22:52:44.451456Z"
                 }
             ]
         },
