@@ -659,7 +659,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
+                    "file_name": "c2me-fabric-mc26.2-0.4.2-alpha.0.79.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -667,16 +667,16 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/LUiKaxGQ/c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
-                    "id": "LUiKaxGQ",
+                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/AwlLBKzp/c2me-fabric-mc26.2-0.4.2-alpha.0.79.jar",
+                    "id": "AwlLBKzp",
                     "parent_id": "VSNURh3q",
                     "hashes": {
-                        "sha512": "69b3b5cc0cc451f968e6c7cf157a4cdd29a0f79b54d1a706368b709ff949e359691979958d3e98ea26eb431a0473ca94bec0a869e203bdcdbcda475d90759d37",
-                        "sha1": "7cbdace5483f186ed832a90cd6029f7b19497346"
+                        "sha512": "8e6fc2f7fccb3891b38131ad15ade825982530902737dacc7b7d241046d885370835352864e8430d1703522420bcf171c2ab79ee0d2aa74daf41b67b86ace9b2",
+                        "sha1": "2e486e814ed04d191a88c045e5fae840a6299e58"
                     },
                     "required_dependencies": [],
-                    "size": 4107184,
-                    "date_published": "2026-11-26T14:44:22.022929Z"
+                    "size": 4107764,
+                    "date_published": "2026-12-23T14:49:38.684634Z"
                 }
             ]
         },
