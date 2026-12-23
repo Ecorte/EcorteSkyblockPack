@@ -4075,7 +4075,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyOcean-1.19.0-26.2.jar",
+                    "file_name": "SkyOcean-1.19.1-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4083,19 +4083,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/JgDYWSKn/SkyOcean-1.19.0-26.2.jar",
-                    "id": "JgDYWSKn",
+                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/xEouLAAn/SkyOcean-1.19.1-26.2.jar",
+                    "id": "xEouLAAn",
                     "parent_id": "dIczrQAR",
                     "hashes": {
-                        "sha512": "5253724799deea5b543edbfc5095859263abf34bb3a5a24616485d57806875275d4a83b0ba70902e416bb8787756f216ed2baf8daa7d82e95b83a9b1e891564c",
-                        "sha1": "e44efd222ada94cc37468bc5bbbc70e37c8b1058"
+                        "sha512": "454b8c3926c9536d2c0d256325b8a1e2ef3bdfdb07647e89aabf4cf60e1ba9b59c5243465c23e8fd0b4f1e4860c95066fb246e6af586a8ea7d90c33b7680e264",
+                        "sha1": "2b0a81dd30a87b48def896caf793db5daca3bb8e"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 13756702,
-                    "date_published": "2026-12-05T19:51:09.491305Z"
+                    "size": 14075683,
+                    "date_published": "2026-12-23T00:09:41.833403Z"
                 }
             ]
         },
@@ -5094,7 +5094,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "devonian-1.38.9.jar",
+                    "file_name": "devonian-1.39.9.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -5102,20 +5102,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/j4Tr5Ve2/versions/vS7MGrfj/devonian-1.38.9.jar",
-                    "id": "vS7MGrfj",
+                    "url": "https://cdn.modrinth.com/data/j4Tr5Ve2/versions/4bmvVt2X/devonian-1.39.9.jar",
+                    "id": "4bmvVt2X",
                     "parent_id": "j4Tr5Ve2",
                     "hashes": {
-                        "sha512": "0c61699a67f55385f45420ea15d53eb3282c75fcdd9174bb089dcf94eaa60e18d9304c534fc6ace5944f72c7baaa19050e37123b4333401f29682786d23f91f1",
-                        "sha1": "735c27b522877afed8f9bc41924f2d1792b5738d"
+                        "sha512": "97058481292e42a051c063f3d28c590a53240a735568a3d3d4363f42dae346137fed4b21eeec3312cbfd433d4056b3adb20d939007d1253e96aa0a4a0f46a399",
+                        "sha1": "a0a9ae0bb47fb3804c99fd3bcea6bea7dea78376"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
-                        "1A2mKfBx",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "1A2mKfBx"
                     ],
-                    "size": 4151574,
-                    "date_published": "2026-12-06T21:16:28.071769Z"
+                    "size": 4165075,
+                    "date_published": "2026-12-23T03:58:59.255427Z"
                 }
             ]
         },
