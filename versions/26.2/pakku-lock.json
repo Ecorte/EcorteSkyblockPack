@@ -4509,27 +4509,29 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Sophie's Enchants V2.3.2.zip",
+                    "file_name": "Sophie's Enchants V2.3.3.zip",
                     "mc_versions": [
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4.1",
+                        "26.4"
                     ],
                     "loaders": [
                         "minecraft"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/EX7PlHk8/Sophie's Enchants V2.3.2.zip",
-                    "id": "EX7PlHk8",
+                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/zZODY9Pj/Sophie's Enchants V2.3.3.zip",
+                    "id": "zZODY9Pj",
                     "parent_id": "XBG9JHVh",
                     "hashes": {
-                        "sha512": "97df982f4ca82d87da919383892b46c020c50730fa2475657507196a7c189c3f5ddf8cfced9a0eacd5b6477a55d578131da6ecf19356ce5370a9c7825d0262f2",
-                        "sha1": "e113c0a26c3b3bd2a00681baef78559a4f9bdbe2"
+                        "sha512": "976237354e878f0ca0f2980c3fd6d48a33a416aa310ac9966d2edd69c7d25d4c27b7805f0e4f1c04af3379866a2cca38affdbdb6a5814b43c83fba8a1c8f87d0",
+                        "sha1": "eec6f14e752046c5afad2b3fa87623f100eddc93"
                     },
                     "required_dependencies": [
                         "fc4wBpRx"
                     ],
-                    "size": 645807,
-                    "date_published": "2026-11-24T17:20:19.430938Z"
+                    "size": 645860,
+                    "date_published": "2026-12-23T11:19:40.816486Z"
                 }
             ]
         },
