@@ -157,7 +157,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "behindyouv3-3.5.3+26.2.jar",
+                    "file_name": "behindyouv3-3.5.5+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -165,19 +165,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/LTKZ8ZUG/behindyouv3-3.5.3+26.2.jar",
-                    "id": "LTKZ8ZUG",
+                    "url": "https://cdn.modrinth.com/data/sAFPANmp/versions/Tz5hAntc/behindyouv3-3.5.5+26.2.jar",
+                    "id": "Tz5hAntc",
                     "parent_id": "sAFPANmp",
                     "hashes": {
-                        "sha512": "1257d90a92b29e770889621c041fd030dde1e07b4d9093628f40f554d67f9026ce98f8ee74e866aae542377a06d0093a3094b53a621148a93764430babb05820",
-                        "sha1": "c37238790790b69b34af526d0b79e450e560aefa"
+                        "sha512": "d92f6574aadb24d6338b7a7fcbfb700a3694b4246c10f936ae4c4c63a7fb0a10f1d09e5355dfc799e2eb29e250a170c301e5260197fe7c1944c84eb466e772f0",
+                        "sha1": "86f39f39764bea0bbf3a94a2af89c0b89bd1eec2"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 97965,
-                    "date_published": "2026-12-03T11:28:50.379543Z"
+                    "size": 98115,
+                    "date_published": "2026-12-24T11:18:03.422660Z"
                 }
             ]
         },
@@ -452,7 +452,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chattweaks-1.2.7+26.2.jar",
+                    "file_name": "chattweaks-1.2.8+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -460,19 +460,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/CpSjTJFQ/chattweaks-1.2.7+26.2.jar",
-                    "id": "CpSjTJFQ",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/59yhouZp/chattweaks-1.2.8+26.2.jar",
+                    "id": "59yhouZp",
                     "parent_id": "8LNT47ZH",
                     "hashes": {
-                        "sha512": "330ed82a9bf41f5a7f5b78d36d172ab99372ddc85b7b3099fa5d0d386f759beefbcf48f1b300f05c9e1e1e177118b888ac942b25da0e2ffcedebbd1a7ce983c4",
-                        "sha1": "6f49d178bd3415ba94eb5adaf94c404806d3adab"
+                        "sha512": "bfe78ceb01a54b7eb9942903a7607573419a0a6beb9b7918ab4e15530e45a594d0d43593c3842d7c8a4cd0dbd36d257a4c6051f9a76acb322116036fcb1d0b12",
+                        "sha1": "2fa521b97007b8b8ac8e26284e8909b2883e4db9"
                     },
                     "required_dependencies": [
-                        "AibBIVmj",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "AibBIVmj"
                     ],
-                    "size": 112778,
-                    "date_published": "2026-12-22T04:12:05.025520Z"
+                    "size": 116713,
+                    "date_published": "2026-12-24T11:36:30.232716Z"
                 }
             ]
         },
@@ -577,7 +577,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "colorsaturation-1.3.5+26.2.jar",
+                    "file_name": "colorsaturation-1.3.7+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -585,19 +585,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/IDLI3FbY/colorsaturation-1.3.5+26.2.jar",
-                    "id": "IDLI3FbY",
+                    "url": "https://cdn.modrinth.com/data/fLNnSWgM/versions/NC3vQzKr/colorsaturation-1.3.7+26.2.jar",
+                    "id": "NC3vQzKr",
                     "parent_id": "fLNnSWgM",
                     "hashes": {
-                        "sha512": "68d72ca2d167fe988f75e88e45f767dcab0f5e27281a63b3405a351ca4d28cfa24107fd208bf9566e8f47fe482909c656fbe27c518b06d4a2ccf88cb74e1a3ff",
-                        "sha1": "f97905bef7c3c79e8b8930f33f3e4af29ccf97be"
+                        "sha512": "263ddcf3924b16ba5e6ef660f979d4f0a22e889384d7669c3a6ac4a9e0ca0cd132f46a6dab0b5d810fcfce5d12ff2185356ff211174d74fa22929fd48a1c22b1",
+                        "sha1": "fbe4ea434c8a8f5356d24fc69ed32e0f37a9d3cf"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "Ha28R6CL"
                     ],
-                    "size": 85800,
-                    "date_published": "2026-12-05T15:23:58.977361Z"
+                    "size": 85799,
+                    "date_published": "2026-12-24T11:04:04.944393Z"
                 }
             ]
         },
@@ -919,7 +919,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "damagetint-3.8.0+26.2.jar",
+                    "file_name": "damagetint-3.9.0+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -927,19 +927,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/JxJGjTuD/damagetint-3.8.0+26.2.jar",
-                    "id": "JxJGjTuD",
+                    "url": "https://cdn.modrinth.com/data/6zatK8W5/versions/2cDWYxBD/damagetint-3.9.0+26.2.jar",
+                    "id": "2cDWYxBD",
                     "parent_id": "6zatK8W5",
                     "hashes": {
-                        "sha512": "6b0ebd8ad87e134c96cfd45250652806edced98bcc4e1f0e615d7d1defa5882bdce6264b0d68aefd02e3cf13c48d1c395ef2bdccc7be27a189b25a6eb16ac26f",
-                        "sha1": "8127a1603a56e8d823a1be2f1b0de035d37d25b7"
+                        "sha512": "5dc8561381d834ed639f748107381f1d7803dc03df2e7ce022a26abcf9055d84ac6eff4c0c8200e578786ce7b03c83d684f8f8ef6b27a6f95394c6ece5ef5999",
+                        "sha1": "35e80fc729d7912e30837e788378dbb4a9d9adbd"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "AibBIVmj"
+                        "AibBIVmj",
+                        "Ha28R6CL"
                     ],
-                    "size": 65522,
-                    "date_published": "2026-12-20T11:51:49.681979Z"
+                    "size": 68481,
+                    "date_published": "2026-12-24T11:02:33.514826Z"
                 }
             ]
         },
@@ -3387,7 +3387,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polynametag-1.5.2+26.2.jar",
+                    "file_name": "polynametag-1.5.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3395,19 +3395,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/T20stpbh/polynametag-1.5.2+26.2.jar",
-                    "id": "T20stpbh",
+                    "url": "https://cdn.modrinth.com/data/HK3p7LMj/versions/xqFlMSeV/polynametag-1.5.3+26.2.jar",
+                    "id": "xqFlMSeV",
                     "parent_id": "HK3p7LMj",
                     "hashes": {
-                        "sha512": "1b065251e83258e9d004828a308f075c1dc5adaaa017c560b2843cd230fa512dd8885cff103e18894f1f9bfdd4e4e5c39f76db6dc1ab198e8f8b12010b5a99b5",
-                        "sha1": "01288df2ac716e8221407d3096a8e4f494d0e166"
+                        "sha512": "b21e3fc4ba433203bf2d6049eb04abbeed1b51f47f9e37cca9b35854576b43235a03cf54d2bc0df750c1093650a0f6cbb18ebae380cc10f4e1e8e9a8c706941c",
+                        "sha1": "852ce9cb23d94e9cfe2a6d3e484bbec18208b959"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "Ha28R6CL"
                     ],
-                    "size": 105129,
-                    "date_published": "2026-12-24T00:50:52.462858Z"
+                    "size": 117769,
+                    "date_published": "2026-12-24T11:33:00.744120Z"
                 }
             ]
         },
@@ -3431,7 +3431,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polysprint-1.3.8+26.2.jar",
+                    "file_name": "polysprint-1.3.9+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3439,20 +3439,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/q2BuyAHz/polysprint-1.3.8+26.2.jar",
-                    "id": "q2BuyAHz",
+                    "url": "https://cdn.modrinth.com/data/i9xRThb3/versions/X7kHrXtC/polysprint-1.3.9+26.2.jar",
+                    "id": "X7kHrXtC",
                     "parent_id": "i9xRThb3",
                     "hashes": {
-                        "sha512": "48ec05e508edcd9dde777cef1c9fc59a0dea4fb8f0a53b777d235b980da9078e57a12a24dd490eed048e37aa5c348a455e1e37209ff0ed992da91ace3645cce4",
-                        "sha1": "76a4eca7e6dd768c636f0b8231248118619e9397"
+                        "sha512": "62c090d79cef829c0c800df4dd8257e389439b878277db0dc331974863d329047d0a2c3c9f01ab23f927058d7049a0331cc6a869c93c6be71462ee27ce0b00a0",
+                        "sha1": "fb55c2a792ea042de5ec72a6d7304294d89ecf67"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
+                        "AibBIVmj",
                         "P7dR8mSH",
-                        "AibBIVmj"
+                        "Ha28R6CL"
                     ],
-                    "size": 101835,
-                    "date_published": "2026-12-12T16:12:53.392156Z"
+                    "size": 113154,
+                    "date_published": "2026-12-24T11:15:03.951690Z"
                 }
             ]
         },
@@ -3476,7 +3476,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polytime-1.3.5+26.2.jar",
+                    "file_name": "polytime-1.4.0+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3484,19 +3484,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/RQ2Mr9WI/polytime-1.3.5+26.2.jar",
-                    "id": "RQ2Mr9WI",
+                    "url": "https://cdn.modrinth.com/data/m3kNp1iP/versions/FZNYwLOI/polytime-1.4.0+26.2.jar",
+                    "id": "FZNYwLOI",
                     "parent_id": "m3kNp1iP",
                     "hashes": {
-                        "sha512": "d55302a4355e29041d4c84d81519ee2df385d077218b1f33702b17ed88ca06155c1e377b3fc3866fea78d8731d8b6baaf9664fa9670516a94f60506b924f3972",
-                        "sha1": "91cf0585e2f92f898020f7d5e5f1702d572f8a61"
+                        "sha512": "c5da78e4a14aaef20c47ffc7615c2951c2c86ed6d5f9e910b1aa3147b76d5121a48586fb8d7da5b425dbe4aae3350357309a6bbf65818b318c9246fc7042747d",
+                        "sha1": "7054772e41fe7adaa0f6c2c2fb4549d57610705b"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "Ha28R6CL"
                     ],
-                    "size": 141591,
-                    "date_published": "2026-12-01T04:46:42.871273Z"
+                    "size": 144693,
+                    "date_published": "2026-12-24T11:20:00.707516Z"
                 }
             ]
         },
@@ -4555,7 +4555,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "soundtweaks-1.0.2+26.2.jar",
+                    "file_name": "soundtweaks-1.0.4+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4563,20 +4563,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/7hJZhArg/versions/OvtL7Kpa/soundtweaks-1.0.2+26.2.jar",
-                    "id": "OvtL7Kpa",
+                    "url": "https://cdn.modrinth.com/data/7hJZhArg/versions/4FKPoxEl/soundtweaks-1.0.4+26.2.jar",
+                    "id": "4FKPoxEl",
                     "parent_id": "7hJZhArg",
                     "hashes": {
-                        "sha512": "d1f41169a95de052306bccbc188d334238716fd60ce82f09f4c619f8589755104f8f4b9177038a5c58fdf21eb33c3f83cb68816afffe46b1f8d80b46d31b5866",
-                        "sha1": "c244c7136f40d8765feec0a426a5b3b0534a626a"
+                        "sha512": "bdeeddfbf76eefe1bbb183f28932c342b1633808e2fd0784c1e90c154e5a1f824c84855f9240a473064761b1d6c64236f4fea776b10a73ebd2739b83ae75addb",
+                        "sha1": "77e0e34676ea11529e64821c9663c64a544e6c43"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
+                        "AibBIVmj",
                         "Ha28R6CL",
-                        "AibBIVmj"
+                        "P7dR8mSH"
                     ],
-                    "size": 24127,
-                    "date_published": "2026-11-17T20:50:05.165874Z"
+                    "size": 38048,
+                    "date_published": "2026-12-24T11:15:20.921840Z"
                 }
             ]
         },
@@ -4717,7 +4717,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "vanillahud-3.5.26+26.2.jar",
+                    "file_name": "vanillahud-3.5.27+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4725,20 +4725,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/Oi8sl9oC/vanillahud-3.5.26+26.2.jar",
-                    "id": "Oi8sl9oC",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/6sDo9KH7/vanillahud-3.5.27+26.2.jar",
+                    "id": "6sDo9KH7",
                     "parent_id": "pWXJaKrX",
                     "hashes": {
-                        "sha512": "2882b160fa4b0d160acd75e1af100997098adbb0e751cc2b7a5efd3d43f81115a5837be5272fa0fbc36cd4dea74e37391feea65e2ec0138dbf21d090e0a84443",
-                        "sha1": "59a7ea2291765510850a266023483f4b1cdd46db"
+                        "sha512": "3bf773f9eeea3479719f0a2a822881199b89c3d1cf437cd15cf65d7a22806e00f6adef50d98f03b097158f1993ae0dcc35b5243a28b9c35fd7acec5b8ee1d7d7",
+                        "sha1": "fc19621bcd50a85e25e819c80b15cd85c840dffd"
                     },
                     "required_dependencies": [
-                        "AibBIVmj",
+                        "P7dR8mSH",
                         "Ha28R6CL",
-                        "P7dR8mSH"
+                        "AibBIVmj"
                     ],
-                    "size": 518905,
-                    "date_published": "2026-12-23T21:59:48.196560Z"
+                    "size": 529651,
+                    "date_published": "2026-12-24T12:08:15.739653Z"
                 }
             ]
         },
