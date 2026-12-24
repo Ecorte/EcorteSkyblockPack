@@ -4075,7 +4075,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyOcean-1.19.1-26.2.jar",
+                    "file_name": "SkyOcean-1.19.3-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4083,19 +4083,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/xEouLAAn/SkyOcean-1.19.1-26.2.jar",
-                    "id": "xEouLAAn",
+                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/dTluSkpn/SkyOcean-1.19.3-26.2.jar",
+                    "id": "dTluSkpn",
                     "parent_id": "dIczrQAR",
                     "hashes": {
-                        "sha512": "454b8c3926c9536d2c0d256325b8a1e2ef3bdfdb07647e89aabf4cf60e1ba9b59c5243465c23e8fd0b4f1e4860c95066fb246e6af586a8ea7d90c33b7680e264",
-                        "sha1": "2b0a81dd30a87b48def896caf793db5daca3bb8e"
+                        "sha512": "68fa3ebfb0e5c475a491196535d3c4517b791154a301fcc1fd076ebf6a03fc0084d010c7beb6d124daea28c0258a853b7c0f3b7b1f438073e9cda58e57947487",
+                        "sha1": "0be63e8f61b8d289b921752cff7056a3b54dfc32"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 14075683,
-                    "date_published": "2026-12-23T00:09:41.833403Z"
+                    "size": 14076041,
+                    "date_published": "2026-12-24T22:09:14.324173Z"
                 }
             ]
         },
@@ -4509,7 +4509,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Sophie's Enchants V2.3.3.zip",
+                    "file_name": "Sophie's Enchants V3.cats.zip",
                     "mc_versions": [
                         "26.2",
                         "26.3",
@@ -4520,18 +4520,18 @@
                         "minecraft"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/zZODY9Pj/Sophie's Enchants V2.3.3.zip",
-                    "id": "zZODY9Pj",
+                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/lQZky9qZ/Sophie's Enchants V3.cats.zip",
+                    "id": "lQZky9qZ",
                     "parent_id": "XBG9JHVh",
                     "hashes": {
-                        "sha512": "976237354e878f0ca0f2980c3fd6d48a33a416aa310ac9966d2edd69c7d25d4c27b7805f0e4f1c04af3379866a2cca38affdbdb6a5814b43c83fba8a1c8f87d0",
-                        "sha1": "eec6f14e752046c5afad2b3fa87623f100eddc93"
+                        "sha512": "53889720fc1d53f9b4efa67381bf7371d5fe2b480bf236bd5f21858acdf8e8125f91d5aa1b068ae0e2328d33f26c9d96d6152671c5aafabe29cebbfe31ba8d52",
+                        "sha1": "fad9382603f0adc23c17327ab9561a3ef166b76b"
                     },
                     "required_dependencies": [
                         "fc4wBpRx"
                     ],
-                    "size": 645860,
-                    "date_published": "2026-12-23T11:19:40.816486Z"
+                    "size": 188419,
+                    "date_published": "2026-12-24T18:55:35.072063Z"
                 }
             ]
         },
