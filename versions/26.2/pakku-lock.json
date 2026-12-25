@@ -3074,7 +3074,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "OneConfig-26.2-fabric-1.12.1.jar",
+                    "file_name": "OneConfig-26.2-fabric-1.13.0.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3082,20 +3082,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/g8yErvzM/OneConfig-26.2-fabric-1.12.1.jar",
-                    "id": "g8yErvzM",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/wi5SFUyi/OneConfig-26.2-fabric-1.13.0.jar",
+                    "id": "wi5SFUyi",
                     "parent_id": "AibBIVmj",
                     "hashes": {
-                        "sha512": "715f9c25ac31cb241bad8e8a2a4740744a1880745e536353da64c97c4fc346cd88988eb8c884af7c28450fb1880a033dafe2853d624dc385888a846b99d68ad3",
-                        "sha1": "efa00f5f8fd5c4981ae6e39eeb414dfcf341a644"
+                        "sha512": "079a9cd8ff60abbf148a7ed2c7e8fc53e6e55264195425e378a7c2adb510153dd75c24a9e8f364e5742c8a8dfa3368a1c89e7faa68ae1792dfdfb069a1e372ad",
+                        "sha1": "0225ce4b8c25de9091764dc8d77f1c193b1702fc"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
                         "eHe8QhtD",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 15226499,
-                    "date_published": "2026-12-17T02:10:28.149747Z"
+                    "size": 15408784,
+                    "date_published": "2026-12-25T16:41:48.628407Z"
                 }
             ]
         },
@@ -3344,7 +3344,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polycompose-26.2-fabric-3.2.2.jar",
+                    "file_name": "polycompose-26.2-fabric-3.3.0.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3352,19 +3352,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/9Y73ZzHw/polycompose-26.2-fabric-3.2.2.jar",
-                    "id": "9Y73ZzHw",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/mDo7xXmb/polycompose-26.2-fabric-3.3.0.jar",
+                    "id": "mDo7xXmb",
                     "parent_id": "eHe8QhtD",
                     "hashes": {
-                        "sha512": "ba328ddb4d1f1b0c52878e0da907065be35a0aa593be20f45a996d19f8b1d714b1ccc740e5550c4ccb0d5d6ee1a83f1b69af2a7563fec082a73d56391cef13d0",
-                        "sha1": "3d19ccf8d2103b9b758ff16a1b47e860cd3247ac"
+                        "sha512": "e3142b86f8eb0a4da3220cb63043a1579ba06a0963209da6d2b6a03a70578604472b22febbcdd3450dc1917221079fe2fa9b5bf2522e2158db7f7f785f6137d0",
+                        "sha1": "2e2dac5232866b3ccceec08b4fd92543780cb3a0"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 15947916,
-                    "date_published": "2026-12-19T18:10:04.126440Z"
+                    "size": 15953635,
+                    "date_published": "2026-12-25T16:23:33.224612Z"
                 }
             ]
         },
