@@ -1128,7 +1128,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "evergreenhud-3.10.6+26.2.jar",
+                    "file_name": "evergreenhud-3.10.7+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1136,20 +1136,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/e13Vyoih/evergreenhud-3.10.6+26.2.jar",
-                    "id": "e13Vyoih",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/pcv5EsFL/evergreenhud-3.10.7+26.2.jar",
+                    "id": "pcv5EsFL",
                     "parent_id": "1yIQcc2b",
                     "hashes": {
-                        "sha512": "8ea4d9de7a837676fc5d0fa3f58856a9084957318e403cf8105e8a11686068384ac3011851fe1e4d8222e26f4f6e5b6654e687155acfdb6b6df31811aa78dc13",
-                        "sha1": "dc9c6b3ef772896d17a9f72c50d1b4701cba8564"
+                        "sha512": "b3b94687e29a7ee591fe9b593ba37a0abd82313672bf622cf8c0d29e8201074c66118e6f88902768e7c8ca2e9f56f783912530a4ae15a7e54511244a22174f5f",
+                        "sha1": "9921c4a50b1cc6f9486dbf7b67124f88aec69fb9"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
                         "AibBIVmj",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 1482372,
-                    "date_published": "2026-12-24T10:44:32.601111Z"
+                    "size": 1365982,
+                    "date_published": "2026-12-26T19:44:31.987286Z"
                 }
             ]
         },
@@ -3566,7 +3566,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polydium-1.5.2+26.2.jar",
+                    "file_name": "polydium-1.5.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3574,20 +3574,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/ZaevSokx/polydium-1.5.2+26.2.jar",
-                    "id": "ZaevSokx",
+                    "url": "https://cdn.modrinth.com/data/hbSfT032/versions/O2hJJ8vL/polydium-1.5.3+26.2.jar",
+                    "id": "O2hJJ8vL",
                     "parent_id": "hbSfT032",
                     "hashes": {
-                        "sha512": "f05cc6f2012125210a5e29fdfef8f817bbabf47e313b729fef1cf7b92793f51250ad08db6a68390556d1f15bf5d430c95d2c8e0c3b9dbf58f4340e69ba6a1273",
-                        "sha1": "d8eaa767ddb6837defd632877ce9cbac78d88ecb"
+                        "sha512": "cc71293d84a329f331ee504e609da74d4e91e8239a4b47b7fedf209d61c29c32094e62804a284b797de236c0b910fab940274b44b36110beea63d5559eed9a43",
+                        "sha1": "6227c0ac5f7a36340deda43eebe684a8ae8d6da8"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj",
                         "P7dR8mSH"
                     ],
-                    "size": 3722766,
-                    "date_published": "2026-12-26T06:17:02.012227Z"
+                    "size": 3728165,
+                    "date_published": "2026-12-26T20:56:17.338968Z"
                 }
             ]
         },
@@ -3942,7 +3942,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyBlockPv-1.10.1-26.2.jar",
+                    "file_name": "SkyBlockPv-1.10.2-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3950,19 +3950,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8yqXwFLl/versions/3KqYO7C4/SkyBlockPv-1.10.1-26.2.jar",
-                    "id": "3KqYO7C4",
+                    "url": "https://cdn.modrinth.com/data/8yqXwFLl/versions/AQleJND3/SkyBlockPv-1.10.2-26.2.jar",
+                    "id": "AQleJND3",
                     "parent_id": "8yqXwFLl",
                     "hashes": {
-                        "sha512": "c1ccd8b35b780c8ae2d74adf1d8f3d91912ef677342fd80c3f0a1d528de635a392f12e105a9ecbc941e2f9a285ac61715674cabf2c6749333fc32b1c09d2d882",
-                        "sha1": "9c44010d14d98b5f27beba8f5b30ddb76e7ac7af"
+                        "sha512": "7db351ad02720517282257af8106e4e39e15cc62aaedf33da257aeb3ad5938f6a14d647ff6856d72e09b3c565d692400163fcfe8c677e4329ca5ca61a789fcdb",
+                        "sha1": "5e359e18572214c4e7b379b908b882b9c519fa0d"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 11898984,
-                    "date_published": "2026-12-12T13:54:07.971678Z"
+                    "size": 12228719,
+                    "date_published": "2026-12-26T19:36:31.944862Z"
                 }
             ]
         },
