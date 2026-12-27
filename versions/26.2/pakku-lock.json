@@ -2524,7 +2524,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "malilib-fabric-26.2-0.29.7.jar",
+                    "file_name": "malilib-fabric-26.2-0.29.8.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2532,16 +2532,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/BnTeF91q/malilib-fabric-26.2-0.29.7.jar",
-                    "id": "BnTeF91q",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/XjzszAGd/malilib-fabric-26.2-0.29.8.jar",
+                    "id": "XjzszAGd",
                     "parent_id": "GcWjdA9I",
                     "hashes": {
-                        "sha512": "9af615d3ded3e5536e91de5b8d67610542159fc0f4981be24d06f687cbfc4f9afeb4f5ba562bf7c3521573f41c179cb1d452fa08086f3ccd61127dde8bff6fed",
-                        "sha1": "d4c1cdc1b85d4f601a3d39c93b832dcf48e640df"
+                        "sha512": "2460327d2d4372adbb4836d9ea77e3eaebb7fc7288bab5da8d83d226839f7fa4b1a1b860ed1fc17f85ae165594c84cb947d0b4573e17265c0aec0715d32d9e74",
+                        "sha1": "5cf572316f91e1f83215c5d25b4fdf481c67e8d4"
                     },
                     "required_dependencies": [],
-                    "size": 2091776,
-                    "date_published": "2026-11-30T23:29:29.192337Z"
+                    "size": 2138896,
+                    "date_published": "2026-12-27T18:08:41.065445Z"
                 }
             ]
         },
@@ -2564,7 +2564,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "minihud-fabric-26.2-0.40.8.jar",
+                    "file_name": "minihud-fabric-26.2-0.40.9.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2572,18 +2572,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/jL8mfKwK/minihud-fabric-26.2-0.40.8.jar",
-                    "id": "jL8mfKwK",
+                    "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/znUNbEkb/minihud-fabric-26.2-0.40.9.jar",
+                    "id": "znUNbEkb",
                     "parent_id": "UMxybHE8",
                     "hashes": {
-                        "sha512": "8d5841d0ba11b2934d72e8c2140fec482a8485bcbcb0fd0f29bda2db7aca3eb8a375e72914ad39787081f3f066e700333d8af61988ca5f7e2e15755e4264ab79",
-                        "sha1": "2297ac98c437dddd74aaa12c970712e9780f9d0a"
+                        "sha512": "83706910eb503b955a2ec6479168472876fff2ba47d34f3e13b684740b45b4cd4b7f6b29d5bd806a03b997229cb3ce1fc0dd9606d53a9e0fdf68ebe3bf92cb26",
+                        "sha1": "8e40591ec1ba3afe4af9c593e25eea1d1c66773d"
                     },
                     "required_dependencies": [
                         "GcWjdA9I"
                     ],
-                    "size": 939377,
-                    "date_published": "2026-11-30T23:41:45.385873Z"
+                    "size": 944252,
+                    "date_published": "2026-12-27T18:24:57.477890Z"
                 }
             ]
         },
@@ -3163,7 +3163,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-2.0.0-beta.6.jar",
+                    "file_name": "obe+26.2-2.0.0-beta.7.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3172,18 +3172,18 @@
                         "quilt"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/Bs5YHJ0p/obe+26.2-2.0.0-beta.6.jar",
-                    "id": "Bs5YHJ0p",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/LMKGOOcc/obe+26.2-2.0.0-beta.7.jar",
+                    "id": "LMKGOOcc",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "3cfc812f65ebaa74f3444a16034485739e067c98a6e88b7a1b1667d11a7aca65168ca1619ebc1c6ea25847178c1de2fb1e2c7feac3ee9edb5c0f27b23a1161f5",
-                        "sha1": "77616bfdf847af49dcf743979160c12f0709118d"
+                        "sha512": "17d39e1c72a79d1a189ff93fba6cc385c94b00cc2e56daeb2c9be88d0416c7a3e1eba47b8450cc6182f535638ee5a31665c1e755802c6649d06ff1a0d6528b71",
+                        "sha1": "f80f828f64487830fb608b8438ff9f058cc41ce9"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 234309,
-                    "date_published": "2026-12-27T14:53:28.413265Z"
+                    "size": 236620,
+                    "date_published": "2026-12-27T17:04:57.748760Z"
                 }
             ]
         },
