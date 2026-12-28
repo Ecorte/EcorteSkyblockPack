@@ -3163,7 +3163,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-2.0.0-beta.7.jar",
+                    "file_name": "obe+26.2-2.0.0-beta.8.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3172,18 +3172,18 @@
                         "quilt"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/LMKGOOcc/obe+26.2-2.0.0-beta.7.jar",
-                    "id": "LMKGOOcc",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/zXI5nMQo/obe+26.2-2.0.0-beta.8.jar",
+                    "id": "zXI5nMQo",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "17d39e1c72a79d1a189ff93fba6cc385c94b00cc2e56daeb2c9be88d0416c7a3e1eba47b8450cc6182f535638ee5a31665c1e755802c6649d06ff1a0d6528b71",
-                        "sha1": "f80f828f64487830fb608b8438ff9f058cc41ce9"
+                        "sha512": "59b41b7e1785827fdf7057fcba88601ae50b48112508d9a5174e486160b0473b2a1d81f720bd849e80e21a272b4dc0e76fb085e2fcce44d71b55d27433dfc8f3",
+                        "sha1": "a70c6cc8c38683f06a1d42c5454f04b6201c7b16"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 236620,
-                    "date_published": "2026-12-27T17:04:57.748760Z"
+                    "size": 239303,
+                    "date_published": "2026-12-28T09:20:58.548327Z"
                 }
             ]
         },
