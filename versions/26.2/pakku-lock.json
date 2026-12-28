@@ -4295,7 +4295,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Skysoft-0.1.33-mc26.2.jar",
+                    "file_name": "Skysoft-0.1.34-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4303,20 +4303,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TTWihmjT/versions/KximIepD/Skysoft-0.1.33-mc26.2.jar",
-                    "id": "KximIepD",
+                    "url": "https://cdn.modrinth.com/data/TTWihmjT/versions/JqC9a1RN/Skysoft-0.1.34-mc26.2.jar",
+                    "id": "JqC9a1RN",
                     "parent_id": "TTWihmjT",
                     "hashes": {
-                        "sha512": "ce6cec8abdef3e35ef4ad7eae22fc1bd05113c486e445633c7f7d1a8f1d6eb75fed2886e4b38da34d8240ad80bbe4f19e992b8e7e73d0d5661cb2b1fbcf479b3",
-                        "sha1": "e09bd2a9f700208d0287a4f8e5f8689ccb307658"
+                        "sha512": "eb5c1e311205b83dab41af91d6dd6d39672a2f41abd7e7a1887ba30c17aca666637ce67d3f043cddc2afbc73458e6f54944b5d0877a507f959c0b2149bba3a9c",
+                        "sha1": "e2f5377acd7bcb4fb82deaa6a7fa0a3e97de649d"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
                         "1A2mKfBx",
+                        "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 11014210,
-                    "date_published": "2026-12-01T05:43:22.857204Z"
+                    "size": 11132489,
+                    "date_published": "2026-12-28T06:45:38.142721Z"
                 }
             ]
         },
