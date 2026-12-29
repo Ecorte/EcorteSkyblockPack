@@ -1803,7 +1803,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "iconographic-1.0.0-beta.8-26.2+e1a2ee81.jar",
+                    "file_name": "iconographic-1.0.0-beta.9-26.2+228cd4ea.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1811,19 +1811,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/T1AEz6Zm/iconographic-1.0.0-beta.8-26.2+e1a2ee81.jar",
-                    "id": "T1AEz6Zm",
+                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/2jYmDBL6/iconographic-1.0.0-beta.9-26.2+228cd4ea.jar",
+                    "id": "2jYmDBL6",
                     "parent_id": "jrPpQCNN",
                     "hashes": {
-                        "sha512": "b0828976338b01b467eb95dcf7ba01c1a4e61b814c772ca50272ce3a6d91415cd5f2fed4151e97d3ff3f8642c19e9d6871594723581805927be82543a655494d",
-                        "sha1": "ef89143ae8e7e4d327aadeafa740de80cfc62f43"
+                        "sha512": "01c936ea12bfff2d76d2c4ce80742bec7e2ebb3fc1d98eb5a18d00c957f899ab3152f26828e7b84b1ea891a23758cf07c37e4a6e6ed74cc115a43c8a9e142a4e",
+                        "sha1": "f091580fa146c1aa04bcb07ac136f6f7c87cfa9c"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 10410932,
-                    "date_published": "2026-12-28T20:48:09.323067Z"
+                    "size": 10478384,
+                    "date_published": "2026-12-29T21:23:22.788870Z"
                 }
             ]
         },
@@ -3607,7 +3607,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "polytone-26.2-6.11.1-fabric.jar",
+                    "file_name": "polytone-26.2-6.11.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3615,16 +3615,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/E7AnHtPa/polytone-26.2-6.11.1-fabric.jar",
-                    "id": "E7AnHtPa",
+                    "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/oABTinWK/polytone-26.2-6.11.2-fabric.jar",
+                    "id": "oABTinWK",
                     "parent_id": "3qAYkBMB",
                     "hashes": {
-                        "sha512": "fbfe40d081f6d32c78a10f69db4e39b4ab4b8720fb053619f9f108391c55a777f3b951e26ec49123e31cf5223d605b18a07953e599497550200a6bd2e755b474",
-                        "sha1": "da9ab70290bc0c1f603859574639f5429a27225c"
+                        "sha512": "522ee357faaf5375f79bdbc8010ababe3596cf7fd2487c24b2c6e7c593860b4b45c6782cd3d7061c34da0544461eaec2f4b0c54873593a0cb1d6c02665ae0c26",
+                        "sha1": "653e9c6b6564085fd1f91636dccfa13d89b5215b"
                     },
                     "required_dependencies": [],
-                    "size": 1872108,
-                    "date_published": "2026-12-27T15:57:08.388502Z"
+                    "size": 1859659,
+                    "date_published": "2026-12-29T22:17:27.934134Z"
                 }
             ]
         },
@@ -3771,7 +3771,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Resourcify (26.2-fabric)-1.8.9.jar",
+                    "file_name": "Resourcify (26.2-fabric)-1.8.10.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3779,19 +3779,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/REBrymru/Resourcify (26.2-fabric)-1.8.9.jar",
-                    "id": "REBrymru",
+                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/HLq0upBH/Resourcify (26.2-fabric)-1.8.10.jar",
+                    "id": "HLq0upBH",
                     "parent_id": "RLzHAoZe",
                     "hashes": {
-                        "sha512": "e7c4d5b1ffb259e15c6f79efee275deb2ed5382adc4c6efd791f55e2f638fbeed2063731e848f99c6142ca408b417d7fd5e7240ab710b1aa653745ed0e918277",
-                        "sha1": "1ab79f952fc84c516eb6982b292820db27080590"
+                        "sha512": "3a64fdb701dd693102196ecd276ac59a46cf68647a03aea778a7cc0a2d9420418894514ea0701d5e65fe876c02d000dc07ef76d59f8bbb01a29da8a313068bcb",
+                        "sha1": "0414b8eb681e341c0b0cad78828f198899a53c68"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 2903621,
-                    "date_published": "2026-12-29T15:52:00.481827Z"
+                    "size": 2904323,
+                    "date_published": "2026-12-29T21:22:31.254229Z"
                 }
             ]
         },
@@ -4467,7 +4467,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.2.jar",
                     "mc_versions": [
                         "26.2",
                         "26.1.2",
@@ -4479,18 +4479,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/RuObFGbA/sodium-shadowy-path-blocks-fabric-7.0.1.jar",
-                    "id": "RuObFGbA",
+                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/yCplfEpZ/sodium-shadowy-path-blocks-fabric-7.0.2.jar",
+                    "id": "yCplfEpZ",
                     "parent_id": "EIa1eiMm",
                     "hashes": {
-                        "sha512": "613d3f18fcbeb1ca37daa98c1f1afe0d8a72eb73d3211e5d02280a138d7c6d24188d3a3e4716b3b8fdd78b12a8824799add0b2d5fc449f54bfda77a256defa77",
-                        "sha1": "cc4db7119694bf7cf05b278c621dec0efa42d290"
+                        "sha512": "648116049236e14877efce9acc28dcbd58631eca33758c1ac8cad891d7eddf7e43373770869723edf9c0747e224f53b05420f94fd2c4134f9b1e90ea9f7ca42c",
+                        "sha1": "7a2c3de6002fea9b839e78ba458d452cb9251ce4"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 72359,
-                    "date_published": "2026-12-13T05:33:54.556995Z"
+                    "size": 69881,
+                    "date_published": "2026-12-29T23:34:48.322446Z"
                 }
             ]
         },
