@@ -109,31 +109,30 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "BadOptimizations-3.0.2-26.1-4.jar",
+                    "file_name": "BadOptimizations-3.0.3-26.1-4.jar",
                     "mc_versions": [
                         "26.1",
                         "26.1.1",
                         "26.1.2",
                         "26.2",
                         "26.3",
-                        "26.4",
-                        "26.4.1"
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric",
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
-                    "id": "Yvs8Kmgr",
+                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
+                    "id": "1Lk71gxV",
                     "parent_id": "g96Z4WVZ",
                     "hashes": {
-                        "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
-                        "sha1": "074b20e416206e11713fd98ede0e770bf3530146"
+                        "sha512": "a004b8f21a6f34086e094062a947b64ad4a3fdb1442c5594d4840a1373beeb4a57d23c6252aaacdcf6c6ef6835ca7ba95fb3dd74bc5da811f5cfb546e0c2a613",
+                        "sha1": "483298522b28c2248294211075c22edec227eaf4"
                     },
                     "required_dependencies": [],
-                    "size": 75769,
-                    "date_published": "2026-12-08T22:36:57.097604Z"
+                    "size": 76534,
+                    "date_published": "2026-12-29T00:54:52.843168Z"
                 }
             ]
         },
@@ -1804,7 +1803,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "iconographic-1.0.0-beta.7-26.2+c8ef76e7.jar",
+                    "file_name": "iconographic-1.0.0-beta.8-26.2+e1a2ee81.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1812,19 +1811,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/2ThPuuMa/iconographic-1.0.0-beta.7-26.2+c8ef76e7.jar",
-                    "id": "2ThPuuMa",
+                    "url": "https://cdn.modrinth.com/data/jrPpQCNN/versions/T1AEz6Zm/iconographic-1.0.0-beta.8-26.2+e1a2ee81.jar",
+                    "id": "T1AEz6Zm",
                     "parent_id": "jrPpQCNN",
                     "hashes": {
-                        "sha512": "953ec8df0fa9c7cdc682884152ef0a020afc5da4f3518bf344dbc40daedb93afd1beccc9e06592234d4c417c0eeb6259d6adf51647c53b07ae965dc525ccdccd",
-                        "sha1": "1046d638b4f95840f86b7e4e2fb38f591eb487c0"
+                        "sha512": "b0828976338b01b467eb95dcf7ba01c1a4e61b814c772ca50272ce3a6d91415cd5f2fed4151e97d3ff3f8642c19e9d6871594723581805927be82543a655494d",
+                        "sha1": "ef89143ae8e7e4d327aadeafa740de80cfc62f43"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 10119929,
-                    "date_published": "2026-12-09T16:08:49.174162Z"
+                    "size": 10410932,
+                    "date_published": "2026-12-28T20:48:09.323067Z"
                 }
             ]
         },
@@ -3163,7 +3162,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-2.0.0-beta.8.jar",
+                    "file_name": "obe+26.2-2.0.0-beta.9.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3172,18 +3171,18 @@
                         "quilt"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/zXI5nMQo/obe+26.2-2.0.0-beta.8.jar",
-                    "id": "zXI5nMQo",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/QdCCuuBR/obe+26.2-2.0.0-beta.9.jar",
+                    "id": "QdCCuuBR",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "59b41b7e1785827fdf7057fcba88601ae50b48112508d9a5174e486160b0473b2a1d81f720bd849e80e21a272b4dc0e76fb085e2fcce44d71b55d27433dfc8f3",
-                        "sha1": "a70c6cc8c38683f06a1d42c5454f04b6201c7b16"
+                        "sha512": "21687ee56fcf32947172aa8849da8345303de5d1909a298e81ba3295cbdf086093b553e456c0813cf77375dc81a3496cef41558c3934b718b6f743120ff5b8e8",
+                        "sha1": "318dfabad94552578900532d533a68b5a5ddbf36"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 239303,
-                    "date_published": "2026-12-28T09:20:58.548327Z"
+                    "size": 240073,
+                    "date_published": "2026-12-28T19:51:54.842414Z"
                 }
             ]
         },
@@ -3898,7 +3897,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyblock-item-list-0.0.26+26.2.jar",
+                    "file_name": "skyblock-item-list-0.0.27+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3906,19 +3905,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/OaKmV2nB/versions/fwytiB2n/skyblock-item-list-0.0.26+26.2.jar",
-                    "id": "fwytiB2n",
+                    "url": "https://cdn.modrinth.com/data/OaKmV2nB/versions/ZIYuQlUB/skyblock-item-list-0.0.27+26.2.jar",
+                    "id": "ZIYuQlUB",
                     "parent_id": "OaKmV2nB",
                     "hashes": {
-                        "sha512": "b29a3323f31288cd36088961986bdbc481d8eb313e4e6262f51adfea1c4e60f915595b48d999942595aa3bb1700efa61377cd37d7df5b6b60d3b0856e12c502e",
-                        "sha1": "cfca0d520b1af93f6069e3d9579a26e4a408f041"
+                        "sha512": "4ea422f3b0ae3fff8ea7876394fdfb2dc570c565c13838685e218d376aa10c19b26b8aaa8adc3ba0bdc74aa70ef2ea01deeadd761a8b94fb8158137e744664a5",
+                        "sha1": "35e9881d6b8a367b23993f5fc8b745c1403cc7ee"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 6108597,
-                    "date_published": "2026-12-14T22:39:44.790342Z"
+                    "size": 6271392,
+                    "date_published": "2026-12-29T02:28:06.457605Z"
                 }
             ]
         },
