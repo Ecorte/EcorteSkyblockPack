@@ -3771,7 +3771,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Resourcify (26.2-fabric)-1.8.8.jar",
+                    "file_name": "Resourcify (26.2-fabric)-1.8.9.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3779,19 +3779,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/UUNk5kJS/Resourcify (26.2-fabric)-1.8.8.jar",
-                    "id": "UUNk5kJS",
+                    "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/REBrymru/Resourcify (26.2-fabric)-1.8.9.jar",
+                    "id": "REBrymru",
                     "parent_id": "RLzHAoZe",
                     "hashes": {
-                        "sha512": "9e3566332957b8c44775d151098043ba6c30edc272c2afaedb534d8ccd8b3d62c84f30e18c57556775ed7151cf66f5ef6d73b4b607e7a0d104161fe99d0742c2",
-                        "sha1": "c6684670f4635f7ea040b0caf41dc394eead4da8"
+                        "sha512": "e7c4d5b1ffb259e15c6f79efee275deb2ed5382adc4c6efd791f55e2f638fbeed2063731e848f99c6142ca408b417d7fd5e7240ab710b1aa653745ed0e918277",
+                        "sha1": "1ab79f952fc84c516eb6982b292820db27080590"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 2901797,
-                    "date_published": "2026-12-07T15:21:24.419284Z"
+                    "size": 2903621,
+                    "date_published": "2026-12-29T15:52:00.481827Z"
                 }
             ]
         },
