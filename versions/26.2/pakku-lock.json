@@ -3558,7 +3558,7 @@
                 "modrinth": "polydium"
             },
             "name": {
-                "modrinth": "Polydium (VulkanMod+)"
+                "modrinth": "Polydium (Vulkan+ Backend)"
             },
             "id": {
                 "modrinth": "hbSfT032"
@@ -3582,9 +3582,9 @@
                         "sha1": "6227c0ac5f7a36340deda43eebe684a8ae8d6da8"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
+                        "P7dR8mSH",
                         "AibBIVmj",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
                     "size": 3728165,
                     "date_published": "2026-12-26T20:56:17.338968Z"
