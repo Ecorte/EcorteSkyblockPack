@@ -4031,7 +4031,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.12.0-mc26.2.jar",
+                    "file_name": "SkyHanni-9.13.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4039,20 +4039,20 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/53420COO/SkyHanni-9.12.0-mc26.2.jar",
-                    "id": "53420COO",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/S0JZ415y/SkyHanni-9.13.0-mc26.2.jar",
+                    "id": "S0JZ415y",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "056cdb4dfec602377d6e3cb6ccd217d08bdcb079aff0a4ed6f96885857df3b508303a3ca9e4b545912447e252e80d1432d533a376612cbbe7331e6ad2f4f123c",
-                        "sha1": "fade2fabf8fadd55b92530226df4436edcfb97d5"
+                        "sha512": "fe61ade6304d4f9214239e13062ff2c1cdc9c25f28f76c820cf08b8255d31706157756e03d92ead72cfba815c54f54841e0ad6f4af7e15a04bb170c7932ec973",
+                        "sha1": "1e855cb46fb6cc04a79b243ea3f5e34d779deb86"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
+                        "1A2mKfBx",
                         "Ha28R6CL",
-                        "1A2mKfBx"
+                        "P7dR8mSH"
                     ],
-                    "size": 29570163,
-                    "date_published": "2026-12-30T06:28:02.195996Z"
+                    "size": 29563331,
+                    "date_published": "2026-12-31T15:41:56.045973Z"
                 }
             ]
         },
