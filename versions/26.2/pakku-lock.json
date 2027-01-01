@@ -3986,7 +3986,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyBlockRpc-1.1.4-26.2.jar",
+                    "file_name": "SkyBlockRpc-1.1.5-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3994,19 +3994,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qESHWJ0N/versions/FhbLv0mk/SkyBlockRpc-1.1.4-26.2.jar",
-                    "id": "FhbLv0mk",
+                    "url": "https://cdn.modrinth.com/data/qESHWJ0N/versions/XUVZVpTQ/SkyBlockRpc-1.1.5-26.2.jar",
+                    "id": "XUVZVpTQ",
                     "parent_id": "qESHWJ0N",
                     "hashes": {
-                        "sha512": "462dacf8c0921939011a7fa01b843e6d3f560e500d3c3939d4573291f3876444a82c26946b936b18abc0e042a93a2245bd9589c7c99e00d0852c2543f090ea40",
-                        "sha1": "c22802678c29a7b869c72e78bd827b59be0a8cce"
+                        "sha512": "ed604dc5d75c8b5438077c0cab429772bcf644d2106255a8cc7a0f07566730073f39ff44373edaa7fb9d8bed30862b9fdaf17bd2b6b4c093acabe8dd41815af6",
+                        "sha1": "4a58dfd42856b98f3ef33d92449b6887915320f9"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 6129922,
-                    "date_published": "2026-10-17T11:44:04.805754Z"
+                    "size": 6522426,
+                    "date_published": "2027-01-01T12:07:46.689756Z"
                 }
             ]
         },
@@ -4031,28 +4031,28 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.13.0-mc26.2.jar",
+                    "file_name": "SkyHanni-10.0.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/S0JZ415y/SkyHanni-9.13.0-mc26.2.jar",
-                    "id": "S0JZ415y",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/B7PzClSJ/SkyHanni-10.0.0-mc26.2.jar",
+                    "id": "B7PzClSJ",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "fe61ade6304d4f9214239e13062ff2c1cdc9c25f28f76c820cf08b8255d31706157756e03d92ead72cfba815c54f54841e0ad6f4af7e15a04bb170c7932ec973",
-                        "sha1": "1e855cb46fb6cc04a79b243ea3f5e34d779deb86"
+                        "sha512": "688d777e854c09cd7afe1f379ceb45f9836e1b4c628d8e1ea8ddeeff6e540b885c0c60fa391483aeeaf7673e11e5f19a6358327c45fcdacb38a6de3e43895d00",
+                        "sha1": "7487f2597b19502b7d0593c8e5c76538347fa618"
                     },
                     "required_dependencies": [
                         "1A2mKfBx",
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 29563331,
-                    "date_published": "2026-12-31T15:41:56.045973Z"
+                    "size": 29546371,
+                    "date_published": "2027-01-01T12:24:39.699207Z"
                 }
             ]
         },
@@ -4718,7 +4718,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "vanillahud-3.5.27+26.2.jar",
+                    "file_name": "vanillahud-3.5.28+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4726,20 +4726,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/6sDo9KH7/vanillahud-3.5.27+26.2.jar",
-                    "id": "6sDo9KH7",
+                    "url": "https://cdn.modrinth.com/data/pWXJaKrX/versions/W709eZ7b/vanillahud-3.5.28+26.2.jar",
+                    "id": "W709eZ7b",
                     "parent_id": "pWXJaKrX",
                     "hashes": {
-                        "sha512": "3bf773f9eeea3479719f0a2a822881199b89c3d1cf437cd15cf65d7a22806e00f6adef50d98f03b097158f1993ae0dcc35b5243a28b9c35fd7acec5b8ee1d7d7",
-                        "sha1": "fc19621bcd50a85e25e819c80b15cd85c840dffd"
+                        "sha512": "4ad131d6ea71c7f968cd393ea0dae66404a336cceeca376d23bab6157b9c6cb9628dd6b652ec64ac5f84839994175f1e67cd22ca413b82fc9d7eeb3af66ac7ae",
+                        "sha1": "a0e36142cf67cc56f2524fd4dd32c8d8f82b6c53"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 529651,
-                    "date_published": "2026-12-24T12:08:15.739653Z"
+                    "size": 526011,
+                    "date_published": "2027-01-01T17:28:19.282857Z"
                 }
             ]
         },
