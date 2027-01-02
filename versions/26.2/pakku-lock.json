@@ -3163,7 +3163,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-2.0.0-beta.10.jar",
+                    "file_name": "obe+26.2-2.0.0.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3171,19 +3171,19 @@
                         "fabric",
                         "quilt"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/QMmkUmD5/obe+26.2-2.0.0-beta.10.jar",
-                    "id": "QMmkUmD5",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/DIfkAVB3/obe+26.2-2.0.0.jar",
+                    "id": "DIfkAVB3",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "47e730fb97d08e89c790a3aa467d34e1809b104bbc61af6e38e48ef568099504db232f83f53bf3e21be6b4da143f729915ea8cdf62dc24010387ca3fe1fd5562",
-                        "sha1": "414c83edb42ac7eb108a6491eead19b688ad9e97"
+                        "sha512": "a95581b8cea355804213fb4e2ba0ef394ecd15d1e02ed577efa8bd7bb3c14129549921689d105949db600a69fcb08020a4bf03c07b83a9ac327f64d6e5c2317f",
+                        "sha1": "134c7081ec65ae050eb19b5448aced837d910682"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 241403,
-                    "date_published": "2026-12-30T14:36:20.678357Z"
+                    "size": 242160,
+                    "date_published": "2027-01-02T11:38:22.833840Z"
                 }
             ]
         },
@@ -4031,28 +4031,28 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-10.0.0-mc26.2.jar",
+                    "file_name": "SkyHanni-10.1.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/B7PzClSJ/SkyHanni-10.0.0-mc26.2.jar",
-                    "id": "B7PzClSJ",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/bgikGG0k/SkyHanni-10.1.0-mc26.2.jar",
+                    "id": "bgikGG0k",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "688d777e854c09cd7afe1f379ceb45f9836e1b4c628d8e1ea8ddeeff6e540b885c0c60fa391483aeeaf7673e11e5f19a6358327c45fcdacb38a6de3e43895d00",
-                        "sha1": "7487f2597b19502b7d0593c8e5c76538347fa618"
+                        "sha512": "23cbec592145f7eaca5474eb363447660727ae2af124d09371bd83b22143d14cbf6664ef7f12bfdb70386ab251a0386c5287d7df2f6519e0e2e23a7030b2c7ff",
+                        "sha1": "88999b2929452fff4454b5cc96951331d4737112"
                     },
                     "required_dependencies": [
-                        "1A2mKfBx",
                         "Ha28R6CL",
+                        "1A2mKfBx",
                         "P7dR8mSH"
                     ],
-                    "size": 29546371,
-                    "date_published": "2027-01-01T12:24:39.699207Z"
+                    "size": 29548196,
+                    "date_published": "2027-01-02T13:47:56.912420Z"
                 }
             ]
         },
